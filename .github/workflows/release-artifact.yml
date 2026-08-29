@@ -18,7 +18,7 @@ jobs:
       - run: npm run check
       - name: Package production site
         run: cd dist && zip -qr ../front-mastery-dist.zip .
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: front-mastery-${{ github.ref_name }}
           path: |
