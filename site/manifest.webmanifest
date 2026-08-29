@@ -1,0 +1,117 @@
+{
+  "id": "/",
+  "name": "Front Mastery؛ مرجع جامع مهندسی Frontend فارسی",
+  "short_name": "Front Mastery",
+  "description": "مرجع جامع و پروژه‌محور فارسی برای HTML، CSS، Tailwind CSS، JavaScript، TypeScript، React، Next.js، SEO، PWA، معماری و مصاحبه Frontend.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "orientation": "any",
+  "background_color": "#0b1020",
+  "theme_color": "#6557e8",
+  "categories": [
+    "education",
+    "developer_tools",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "شروع نقشه راه",
+      "short_name": "شروع",
+      "url": "/tracks/roadmap/",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "آموزش JavaScript",
+      "short_name": "JavaScript",
+      "url": "/tracks/javascript/",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "آموزش React",
+      "short_name": "React",
+      "url": "/tracks/react/",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "آموزش Next.js",
+      "short_name": "Next.js",
+      "url": "/tracks/nextjs/",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "مصاحبه Frontend",
+      "short_name": "مصاحبه",
+      "url": "/tracks/interview/",
+      "icons": [
+        {
+          "src": "/icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/screenshots/desktop.png",
+      "sizes": "1440x900",
+      "type": "image/png",
+      "form_factor": "wide",
+      "label": "صفحه اصلی Front Mastery در دسکتاپ"
+    },
+    {
+      "src": "/screenshots/mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "صفحه اصلی Front Mastery در موبایل"
+    }
+  ]
+}

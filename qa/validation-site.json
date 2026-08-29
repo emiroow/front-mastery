@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "target": "site",
+  "generatedAt": "2026-08-29T11:47:10.427Z",
+  "stats": {
+    "html": 255,
+    "js": 5,
+    "css": 1,
+    "lessons": 110,
+    "tracks": 14,
+    "links": 16206,
+    "ids": 10471,
+    "indexable": 251
+  },
+  "errors": [],
+  "warnings": []
+}

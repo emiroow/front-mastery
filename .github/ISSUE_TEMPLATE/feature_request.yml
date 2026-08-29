@@ -1,0 +1,24 @@
+name: پیشنهاد قابلیت
+about: پیشنهاد برای UI، محتوا، ابزار یا تجربه مطالعه
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: مسئله‌ای که باید حل شود
+      description: به‌جای شروع از راه‌حل، مشکل کاربر را توضیح دهید.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: راه‌حل پیشنهادی
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: گزینه‌ها و Trade-offها
+  - type: dropdown
+    id: area
+    attributes:
+      label: حوزه
+      options: [Content, UI/UX, RTL/i18n, Accessibility, SEO/PWA, Tooling, Offline export, Interview]

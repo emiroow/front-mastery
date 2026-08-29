@@ -1,0 +1,10 @@
+/* TEAM */
+Creator: emiroow
+GitHub: https://github.com/emiroow
+
+/* SITE */
+Name: Front Mastery
+Language: Persian (fa-IR)
+Direction: RTL
+Stack: Semantic HTML, CSS, Vanilla JavaScript, PWA, static build
+Last update: 2026-08-27

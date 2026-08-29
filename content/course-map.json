@@ -1,0 +1,2220 @@
+{
+  "brand": "Front Mastery",
+  "author": "emiroow",
+  "tracks": {
+    "roadmap": {
+      "title": "شروع و نقشه راه",
+      "short": "نقشه راه",
+      "icon": "route",
+      "description": "روش استفاده، برنامه منعطف، پروژه محوری و معیار عبور از هر سطح."
+    },
+    "html": {
+      "title": "HTML",
+      "short": "HTML",
+      "icon": "html",
+      "description": "از ساختار سند و Semantic HTML تا فرم، Media، Accessibility، SEO و صفحات Production."
+    },
+    "css": {
+      "title": "CSS",
+      "short": "CSS",
+      "icon": "css",
+      "description": "Cascade، Layout، Flexbox، Grid، Responsive، معماری CSS، Motion و Debugging حرفه‌ای."
+    },
+    "tailwind": {
+      "title": "Tailwind CSS",
+      "short": "Tailwind",
+      "icon": "tailwind",
+      "description": "Tailwind CSS 4، Theme Variables، Variantها، Design System و استفاده اصولی در React و Next.js."
+    },
+    "javascript": {
+      "title": "JavaScript",
+      "short": "JavaScript",
+      "icon": "javascript",
+      "description": "زبان، Runtime، Object Model، Async، DOM، Web API، Module، Performance و Security."
+    },
+    "typescript": {
+      "title": "TypeScript",
+      "short": "TypeScript",
+      "icon": "typescript",
+      "description": "TypeScript 7، مدل‌سازی Domain، Generic، React Types، Runtime Validation و مقیاس سازمانی."
+    },
+    "react": {
+      "title": "React",
+      "short": "React",
+      "icon": "react",
+      "description": "مدل ذهنی، State، تمام Hookها، معماری Component، Concurrent UI و React 19.2."
+    },
+    "nextjs": {
+      "title": "Next.js",
+      "short": "Next.js",
+      "icon": "nextjs",
+      "description": "App Router، RSC، Cache، Mutation، Auth، SEO، تست، i18n و استقرار Production."
+    },
+    "engineering": {
+      "title": "مهندسی Frontend",
+      "short": "Engineering",
+      "icon": "layers",
+      "description": "API، State، تست، امنیت، Performance، معماری، WebSocket، Monorepo و عملیات Production."
+    },
+    "seo": {
+      "title": "SEO",
+      "short": "SEO",
+      "icon": "search",
+      "description": "Crawl، Index، Intent، Technical SEO، Metadata، Structured Data و Core Web Vitals."
+    },
+    "pwa": {
+      "title": "PWA",
+      "short": "PWA",
+      "icon": "pwa",
+      "description": "Manifest، Service Worker، Cache Strategy، Update، Offline UX و انتشار روی Vercel."
+    },
+    "career": {
+      "title": "بازار کار و برند حرفه‌ای",
+      "short": "Career",
+      "icon": "briefcase",
+      "description": "رزومه، Portfolio، GitHub، LinkedIn، شبکه‌سازی و مسیر استخدام ایران و بین‌المللی."
+    },
+    "interview": {
+      "title": "مصاحبه و System Design",
+      "short": "Interview",
+      "icon": "interview",
+      "description": "سؤال‌های سطح‌بندی‌شده، Live Coding، Debugging، Behavioral و Frontend System Design."
+    },
+    "resources": {
+      "title": "مرجع و منابع",
+      "short": "منابع",
+      "icon": "book",
+      "description": "واژه‌نامه، Cheat Sheet، منابع رسمی و مسیر ادامه یادگیری."
+    }
+  },
+  "lessons": [
+    {
+      "position": 1,
+      "slug": "start",
+      "title": "نقشه راه و روش استفاده",
+      "description": "این فایل برای کسی نوشته شده که React را قبلاً کار کرده اما لازم دارد به‌صورت مرحله‌ای، عمیق و قابل ادامه مدل ذهنی، واژگان فنی، جزئیات API و توان توضیح‌دادن در مصاحبه را بازیا",
+      "track": "roadmap",
+      "trackTitle": "شروع و نقشه راه",
+      "level": "شروع دوره • همه سطوح",
+      "tags": [
+        "نقشه راه",
+        "مصاحبه",
+        "React 19.2",
+        "روش مطالعه"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/start/"
+    },
+    {
+      "position": 2,
+      "slug": "mastery-roadmap",
+      "title": "مسیر منعطف تسلط؛ جلسات حداقل سه‌ساعته",
+      "description": "این مسیر به تقویم وابسته نیست. واحد پیشرفت جلسه‌ی کامل با خروجی قابل سنجش است، نه «روز». جلسه‌ی استاندارد سه ساعت است؛ اگر یک روز فرصت نداشتی چیزی را فشرده یا دوبرابر نمی‌کنی",
+      "track": "roadmap",
+      "trackTitle": "شروع و نقشه راه",
+      "level": "برنامه عملی • منعطف و پروژه‌محور",
+      "tags": [
+        "۱۲ فاز",
+        "جلسه ۳ ساعته",
+        "Resume-friendly",
+        "Checkpoint",
+        "Portfolio"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/mastery-roadmap/"
+    },
+    {
+      "position": 3,
+      "slug": "html-document-semantics",
+      "title": "HTML عمیق؛ Document، Semantic و Content Model",
+      "description": "مدل کامل سند HTML، parser، landmarkها، heading hierarchy، content model و قرارداد معنایی برای صفحات Production.",
+      "track": "html",
+      "trackTitle": "HTML",
+      "level": "پایه تا حرفه‌ای",
+      "tags": [
+        "Document",
+        "Semantic HTML",
+        "Landmark",
+        "Content Model",
+        "RTL"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/html-document-semantics/"
+    },
+    {
+      "position": 4,
+      "slug": "html-forms-validation",
+      "title": "فرم‌های HTML؛ Validation، UX و سناریوهای Production",
+      "description": "آموزش عمیق form، fieldset، input، autocomplete، Constraint Validation، خطا، فایل و سناریوهای واقعی.",
+      "track": "html",
+      "trackTitle": "HTML",
+      "level": "پایه تا حرفه‌ای",
+      "tags": [
+        "Forms",
+        "Validation",
+        "FormData",
+        "Accessibility",
+        "Upload"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/html-forms-validation/"
+    },
+    {
+      "position": 5,
+      "slug": "html-media-responsive",
+      "title": "HTML Media؛ تصویر Responsive، Video و Performance",
+      "description": "تصاویر responsive، picture، srcset، ویدئو، caption، iframe، LCP و سیاست بارگذاری Production.",
+      "track": "html",
+      "trackTitle": "HTML",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "Images",
+        "srcset",
+        "Video",
+        "Iframe",
+        "LCP"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/html-media-responsive/"
+    },
+    {
+      "position": 6,
+      "slug": "html-accessibility-aria",
+      "title": "HTML و Accessibility؛ ARIA، Keyboard و Focus",
+      "description": "راهنمای عمیق semantic HTML، ARIA patterns، accessible name، keyboard behavior، focus و آزمون دستی.",
+      "track": "html",
+      "trackTitle": "HTML",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "ARIA",
+        "Keyboard",
+        "Focus",
+        "Dialog",
+        "Accessible Name"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/html-accessibility-aria/"
+    },
+    {
+      "position": 7,
+      "slug": "html-seo-performance",
+      "title": "HTML برای SEO و Performance؛ Head، لینک و Resource Hint",
+      "description": "Metadata، canonical، لینک crawlable، status، structured data، resource hints و پایه SEO در HTML.",
+      "track": "html",
+      "trackTitle": "HTML",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "SEO",
+        "Metadata",
+        "Canonical",
+        "Structured Data",
+        "Resource Hints"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/html-seo-performance/"
+    },
+    {
+      "position": 8,
+      "slug": "html-production-lab",
+      "title": "پروژه نهایی HTML؛ صفحه آموزشی قابل انتشار",
+      "description": "آزمایشگاه Production برای ساخت صفحه semantic، accessible، SEO-friendly و سریع با rubric و معیار پذیرش.",
+      "track": "html",
+      "trackTitle": "HTML",
+      "level": "پروژه عملی",
+      "tags": [
+        "Capstone",
+        "Semantic",
+        "A11y",
+        "SEO",
+        "Performance"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/html-production-lab/"
+    },
+    {
+      "position": 9,
+      "slug": "css-cascade-specificity",
+      "title": "CSS عمیق؛ Cascade، Specificity و Custom Properties",
+      "description": "مدل دقیق cascade، origin، layer، specificity، inheritance، custom properties و روش Debug اصولی.",
+      "track": "css",
+      "trackTitle": "CSS",
+      "level": "پایه تا حرفه‌ای",
+      "tags": [
+        "Cascade",
+        "Specificity",
+        "Layers",
+        "Custom Properties",
+        "Debug"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/css-cascade-specificity/"
+    },
+    {
+      "position": 10,
+      "slug": "css-box-layout",
+      "title": "CSS Box Model، Sizing، Position و Overflow",
+      "description": "Box model، intrinsic sizing، containing block، stacking context، position، overflow و viewportهای مدرن.",
+      "track": "css",
+      "trackTitle": "CSS",
+      "level": "پایه تا حرفه‌ای",
+      "tags": [
+        "Box Model",
+        "Sizing",
+        "Position",
+        "Overflow",
+        "Stacking"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/css-box-layout/"
+    },
+    {
+      "position": 11,
+      "slug": "css-flex-grid",
+      "title": "Flexbox و CSS Grid؛ Layout از پایه تا Dashboard",
+      "description": "Flex sizing، Grid tracks، auto-fit، subgrid، alignment و الگوهای layout واقعی.",
+      "track": "css",
+      "trackTitle": "CSS",
+      "level": "پایه تا حرفه‌ای",
+      "tags": [
+        "Flexbox",
+        "Grid",
+        "Subgrid",
+        "Intrinsic Sizing",
+        "Dashboard"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/css-flex-grid/"
+    },
+    {
+      "position": 12,
+      "slug": "css-responsive-modern",
+      "title": "Responsive CSS مدرن؛ Container Query، Fluid UI و Mobile UX",
+      "description": "Responsive design مدرن، container query، clamp، safe area، input modality و سناریوهای موبایل.",
+      "track": "css",
+      "trackTitle": "CSS",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "Responsive",
+        "Container Queries",
+        "clamp",
+        "Safe Area",
+        "Touch UX"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/css-responsive-modern/"
+    },
+    {
+      "position": 13,
+      "slug": "css-architecture-tokens",
+      "title": "معماری CSS، Design Token و مقیاس سازمانی",
+      "description": "Cascade layers، CSS Modules، BEM، token architecture، theming و مرزبندی style در پروژه‌های بزرگ.",
+      "track": "css",
+      "trackTitle": "CSS",
+      "level": "میانی تا Lead",
+      "tags": [
+        "Architecture",
+        "Design Tokens",
+        "CSS Modules",
+        "Theming",
+        "Scale"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/css-architecture-tokens/"
+    },
+    {
+      "position": 14,
+      "slug": "css-motion-accessibility",
+      "title": "CSS Motion و Animation؛ UX، Accessibility و Performance",
+      "description": "Transition، keyframes، Web Animations، View Transitions، reduced motion و بهینه‌سازی frame.",
+      "track": "css",
+      "trackTitle": "CSS",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "Animation",
+        "Transition",
+        "Reduced Motion",
+        "View Transitions",
+        "Performance"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/css-motion-accessibility/"
+    },
+    {
+      "position": 15,
+      "slug": "css-debug-performance",
+      "title": "Debugging و Performance در CSS؛ Playbook حرفه‌ای",
+      "description": "روش عیب‌یابی cascade، layout، stacking، overflow، CLS، containment و browser compatibility.",
+      "track": "css",
+      "trackTitle": "CSS",
+      "level": "میانی تا Lead",
+      "tags": [
+        "Debugging",
+        "Performance",
+        "CLS",
+        "Containment",
+        "Browser Support"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/css-debug-performance/"
+    },
+    {
+      "position": 16,
+      "slug": "tailwind-v4-foundations",
+      "title": "Tailwind CSS 4؛ نصب، Utility-first و Theme Variables",
+      "description": "آموزش Tailwind CSS 4، Vite integration، theme variables، source detection و پایه معماری utility-first.",
+      "track": "tailwind",
+      "trackTitle": "Tailwind CSS",
+      "level": "پایه تا حرفه‌ای",
+      "tags": [
+        "Tailwind CSS 4",
+        "Utility-first",
+        "@theme",
+        "Vite",
+        "Tokens"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/tailwind-v4-foundations/"
+    },
+    {
+      "position": 17,
+      "slug": "tailwind-responsive-states",
+      "title": "Tailwind Responsive، Container Query و State Variantها",
+      "description": "Breakpoint، container query، hover/focus، group/peer، ARIA و data attribute variantها در پروژه واقعی.",
+      "track": "tailwind",
+      "trackTitle": "Tailwind CSS",
+      "level": "پایه تا حرفه‌ای",
+      "tags": [
+        "Responsive",
+        "Container Queries",
+        "Variants",
+        "ARIA",
+        "State"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/tailwind-responsive-states/"
+    },
+    {
+      "position": 18,
+      "slug": "tailwind-theme-design-system",
+      "title": "Tailwind Theme و Design System؛ Token تا Primitive",
+      "description": "Theme variables، semantic token، primitiveها، variant contract، RTL و مقیاس Design System با Tailwind.",
+      "track": "tailwind",
+      "trackTitle": "Tailwind CSS",
+      "level": "میانی تا Lead",
+      "tags": [
+        "Design System",
+        "Theme",
+        "Tokens",
+        "Primitives",
+        "RTL"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/tailwind-theme-design-system/"
+    },
+    {
+      "position": 19,
+      "slug": "tailwind-component-variants",
+      "title": "Component Pattern در Tailwind؛ cn، CVA و Variant API",
+      "description": "ساخت componentهای production با clsx، tailwind-merge، CVA، polymorphism و API intent-based.",
+      "track": "tailwind",
+      "trackTitle": "Tailwind CSS",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "Components",
+        "CVA",
+        "tailwind-merge",
+        "Variants",
+        "API Design"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/tailwind-component-variants/"
+    },
+    {
+      "position": 20,
+      "slug": "tailwind-nextjs-integration",
+      "title": "Tailwind CSS در Next.js؛ RSC، Font، Theme و RTL",
+      "description": "Integration اصولی Tailwind با App Router، Server Components، next/font، dark mode، streaming و data-driven UI.",
+      "track": "tailwind",
+      "trackTitle": "Tailwind CSS",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "Next.js",
+        "RSC",
+        "next/font",
+        "Dark Mode",
+        "RTL"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/tailwind-nextjs-integration/"
+    },
+    {
+      "position": 21,
+      "slug": "tailwind-production-debug",
+      "title": "Tailwind Production؛ Build، Debug و Performance",
+      "description": "Source detection، missing class، conflict، Preflight، CSS budget و Playbook انتشار Tailwind.",
+      "track": "tailwind",
+      "trackTitle": "Tailwind CSS",
+      "level": "میانی تا Lead",
+      "tags": [
+        "Production",
+        "Build",
+        "Debugging",
+        "CSS Budget",
+        "Preflight"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/tailwind-production-debug/"
+    },
+    {
+      "position": 22,
+      "slug": "web-platform-foundation",
+      "title": "Web Platform برای React؛ Browser، HTTP، DOM و Storage",
+      "description": "React روی Browser اجرا می‌شود؛ بنابراین بدون فهم DOM، HTTP، URL، storage، rendering pipeline و امنیت Browser، بسیاری از تصمیم‌ها صرفاً حفظ API خواهند بود. این فصل پایه‌ای است",
+      "track": "javascript",
+      "trackTitle": "JavaScript",
+      "level": "زیربنای Frontend • پایه تا حرفه‌ای",
+      "tags": [
+        "Browser",
+        "HTTP",
+        "DOM",
+        "Rendering",
+        "Storage",
+        "Web APIs"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/web-platform-foundation/"
+    },
+    {
+      "position": 23,
+      "slug": "javascript-language-core",
+      "title": "JavaScript Core؛ Scope، Type، Coercion و Function",
+      "description": "هسته زبان JavaScript، execution context، closure، primitive/reference، equality، coercion و function contract.",
+      "track": "javascript",
+      "trackTitle": "JavaScript",
+      "level": "پایه تا حرفه‌ای",
+      "tags": [
+        "Scope",
+        "Closure",
+        "Types",
+        "Coercion",
+        "Functions"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/javascript-language-core/"
+    },
+    {
+      "position": 24,
+      "slug": "javascript-objects-prototypes",
+      "title": "Object Model در JavaScript؛ Prototype، Class و Collection",
+      "description": "Property descriptor، prototype chain، class، composition، Map/Set و Weak collectionها با سناریوهای Production.",
+      "track": "javascript",
+      "trackTitle": "JavaScript",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "Objects",
+        "Prototype",
+        "Class",
+        "Map",
+        "WeakMap"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/javascript-objects-prototypes/"
+    },
+    {
+      "position": 25,
+      "slug": "javascript-async-concurrency",
+      "title": "JavaScript Async؛ Event Loop، Promise و Concurrency",
+      "description": "Event loop، Promise combinatorها، cancellation، timeout، race، concurrency limit، Worker و error model.",
+      "track": "javascript",
+      "trackTitle": "JavaScript",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "Event Loop",
+        "Promises",
+        "AbortController",
+        "Concurrency",
+        "Worker"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/javascript-async-concurrency/"
+    },
+    {
+      "position": 26,
+      "slug": "javascript-dom-web-apis",
+      "title": "DOM و Web API؛ Event، Observer، Storage و Performance",
+      "description": "DOM tree، event delegation، observers، storage، multi-tab، layout performance و security مرز مرورگر.",
+      "track": "javascript",
+      "trackTitle": "JavaScript",
+      "level": "پایه تا حرفه‌ای",
+      "tags": [
+        "DOM",
+        "Events",
+        "Observers",
+        "Storage",
+        "Web APIs"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/javascript-dom-web-apis/"
+    },
+    {
+      "position": 27,
+      "slug": "javascript-modules-performance-security",
+      "title": "JavaScript Modules، Tooling، Performance و Security",
+      "description": "ESM، tree shaking، code splitting، package exports، bundle budget، supply chain و runtime boundary.",
+      "track": "javascript",
+      "trackTitle": "JavaScript",
+      "level": "میانی تا Lead",
+      "tags": [
+        "ESM",
+        "Tree Shaking",
+        "Code Splitting",
+        "Supply Chain",
+        "Security"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/javascript-modules-performance-security/"
+    },
+    {
+      "position": 28,
+      "slug": "javascript-deep-dive",
+      "title": "JavaScript عمیق برای React و Frontend",
+      "description": "این فصل «JavaScript مخصوص حل مسئله در React» است: scope و closure، object model، async control flow، modules، functional patterns و خطاهایی که مستقیماً به stale state، depend",
+      "track": "javascript",
+      "trackTitle": "JavaScript",
+      "level": "زبان و Runtime • پایه تا ارشد",
+      "tags": [
+        "Closure",
+        "Identity",
+        "Async",
+        "Modules",
+        "Concurrency",
+        "Error"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/javascript-deep-dive/"
+    },
+    {
+      "position": 29,
+      "slug": "js-foundation",
+      "title": "JavaScript لازم برای React",
+      "description": "بخش بزرگی از «باگ React» در اصل مشکل JavaScript است. React هر render را مثل اجرای دوباره‌ی یک تابع می‌بیند؛ پس Scope، Closure، Reference و زمان‌بندی باید شفاف باشند.",
+      "track": "javascript",
+      "trackTitle": "JavaScript",
+      "level": "پایه‌ی واقعی • همه سطوح",
+      "tags": [
+        "Closure",
+        "Event Loop",
+        "Immutability",
+        "Promise",
+        "AbortController"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/js-foundation/"
+    },
+    {
+      "position": 30,
+      "slug": "javascript-runtime-boundaries",
+      "title": "JavaScript Runtime Boundaries؛ Browser، Node، Edge و Streaming",
+      "description": "Next.js فقط «React با Routing» نیست؛ کد شما ممکن است در Browser، Node.js، Build Time، Serverless Function یا Edge Runtime اجرا شود. قبل از هر API باید بدانید کد در کدام محیط",
+      "track": "javascript",
+      "trackTitle": "JavaScript",
+      "level": "JavaScript برای Full-stack React • متوسط تا ارشد",
+      "tags": [
+        "JavaScript",
+        "Runtime",
+        "Node.js",
+        "Edge",
+        "Web APIs",
+        "Streams",
+        "AbortSignal"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/javascript-runtime-boundaries/"
+    },
+    {
+      "position": 31,
+      "slug": "typescript-core",
+      "title": "TypeScript پایه و مدل‌سازی Domain",
+      "description": "TypeScript در build/IDE قراردادهای static را بررسی می‌کند و در runtime حذف می‌شود. پاسخ API، localStorage، URL، FormData و پیام WebSocket همچنان unknown در مرز سیستم هستند و",
+      "track": "typescript",
+      "trackTitle": "TypeScript",
+      "level": "Type Safety • همه سطوح",
+      "tags": [
+        "TypeScript",
+        "Union",
+        "Generic",
+        "unknown",
+        "satisfies",
+        "Utility Types"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/typescript-core/"
+    },
+    {
+      "position": 32,
+      "slug": "typescript-components",
+      "title": "TypeScript برای Props، Children و Event",
+      "description": "React.FC<Props> معتبر است، اما اجباری نیست. تعریف function معمولی return inference بهتر و generic ساده‌تری دارد. React.FC در typeهای جدید children را خودکار اضافه نمی‌کند. مع",
+      "track": "typescript",
+      "trackTitle": "TypeScript",
+      "level": "React Types • همه سطوح",
+      "tags": [
+        "Props",
+        "ReactNode",
+        "Events",
+        "ComponentProps",
+        "CSSProperties"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/typescript-components/"
+    },
+    {
+      "position": 33,
+      "slug": "typescript-state-hooks",
+      "title": "TypeScript برای State، Context، Ref و Hook",
+      "description": "برای object خالی {} یا array خالی، type را صریح بده؛ وگرنه inference ممکن است بیش‌ازحد محدود یا مبهم باشد.",
+      "track": "typescript",
+      "trackTitle": "TypeScript",
+      "level": "React Types • همه سطوح",
+      "tags": [
+        "useState",
+        "useReducer",
+        "Context",
+        "Ref",
+        "Custom Hook",
+        "Generics"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/typescript-state-hooks/"
+    },
+    {
+      "position": 34,
+      "slug": "typescript-advanced",
+      "title": "TypeScript پیشرفته: Generic، Polymorphic و API",
+      "description": "Polymorphic API inference قوی می‌دهد ولی declaration و ref typing را پیچیده می‌کند. اگر فقط دو variant داری، دو Component صریح شاید بهتر باشد. Design system عمومی جایی است که",
+      "track": "typescript",
+      "trackTitle": "TypeScript",
+      "level": "Type Safety • میانی تا ارشد",
+      "tags": [
+        "Generics",
+        "Polymorphic",
+        "Zod",
+        "API Types",
+        "FormData",
+        "Result"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/typescript-advanced/"
+    },
+    {
+      "position": 35,
+      "slug": "typescript-production",
+      "title": "TypeScript 7 در Production؛ از مدل Domain تا Type Tests",
+      "description": "TypeScript در Production ابزار مدل‌سازی و کنترل مرزهاست، نه فقط annotation برای props. این فصل از تنظیمات سخت‌گیرانه تا conditional type، API contract، type test، project ref",
+      "track": "typescript",
+      "trackTitle": "TypeScript",
+      "level": "TypeScript 7 • سطح حرفه‌ای",
+      "tags": [
+        "TS 7",
+        "Narrowing",
+        "Generics",
+        "Conditional Types",
+        "Codegen",
+        "Type Tests"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/typescript-production/"
+    },
+    {
+      "position": 36,
+      "slug": "react-mental-model",
+      "title": "React دقیقاً چگونه کار می‌کند؟",
+      "description": "یک Component تابعی است که با props و state، توصیف UI را برمی‌گرداند. JSX به objectهای سبک‌وزن React Element تبدیل می‌شود؛ React این توصیف‌ها را با tree قبلی مقایسه می‌کند و د",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "مدل ذهنی • میانی تا ارشد",
+      "tags": [
+        "Render Phase",
+        "Commit Phase",
+        "Fiber",
+        "Reconciliation",
+        "StrictMode"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/react-mental-model/"
+    },
+    {
+      "position": 37,
+      "slug": "jsx-components",
+      "title": "JSX، Component، Props و Composition",
+      "description": "Props را mutate نکن. هر render باید تنها با ورودی‌های همان render محاسبه شود. اگر Child باید تغییری را درخواست کند، intent را با callback گزارش می‌کند؛ مالک state تصمیم می‌گی",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "توصیف UI • همه سطوح",
+      "tags": [
+        "JSX",
+        "Props",
+        "children",
+        "Composition",
+        "Fragment"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/jsx-components/"
+    },
+    {
+      "position": 38,
+      "slug": "identity-keys",
+      "title": "Reconciliation، Identity و Key",
+      "description": "State داخل تابع «ذخیره» نشده؛ React آن را به identity یک Component در tree وصل می‌کند. Identity عملاً از position + element type + key می‌آید.",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "هویت در Tree • همه سطوح",
+      "tags": [
+        "Reconciliation",
+        "Key",
+        "State Preservation",
+        "Remount"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/identity-keys/"
+    },
+    {
+      "position": 39,
+      "slug": "state-core",
+      "title": "State، Snapshot، Batching و Reducer",
+      "description": "setter فوراً متغیر همان render را تغییر نمی‌دهد. React updateها را queue می‌کند و در render بعدی محاسبه می‌کند. updater function باید pure باشد؛ StrictMode ممکن است آن را برا",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "مدیریت تغییر • همه سطوح",
+      "tags": [
+        "useState",
+        "Snapshot",
+        "Batching",
+        "useReducer",
+        "Immutability"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/state-core/"
+    },
+    {
+      "position": 40,
+      "slug": "events-forms",
+      "title": "Eventها و Formهای پایه",
+      "description": "Event handler در پاسخ به تعامل مشخص کاربر اجرا می‌شود؛ Effect نتیجه‌ی نمایش/همگام‌سازی Component با سیستم خارجی است. ارسال درخواست خرید به‌دلیل click باید در handler باشد، نه",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "تعامل کاربر • همه سطوح",
+      "tags": [
+        "Events",
+        "Propagation",
+        "Controlled",
+        "Uncontrolled",
+        "FormData"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/events-forms/"
+    },
+    {
+      "position": 41,
+      "slug": "state-ownership",
+      "title": "مالکیت State، Context و انتخاب محل داده",
+      "description": "هر بار value provider با Object.is متفاوت شود، consumerها update می‌گیرند. راه‌حل‌ها: state را محلی نگه دار، contextها را بر اساس نرخ تغییر/مسئولیت split کن، children composi",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "طراحی State • همه سطوح",
+      "tags": [
+        "Lifting State",
+        "Context",
+        "Server State",
+        "URL State",
+        "State Machine"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/state-ownership/"
+    },
+    {
+      "position": 42,
+      "slug": "hooks-reference",
+      "title": "مرجع کامل Hookها و Custom Hook",
+      "description": "این Hookها update را متوقف نمی‌کنند؛ فقط value/function قبلی را تا ثابت‌بودن dependencyها reuse می‌کنند. فایده وقتی ایجاد می‌شود که مصرف‌کننده identity را مهم بداند: memo ، d",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "API هسته • همه سطوح",
+      "tags": [
+        "Hooks",
+        "Rules of Hooks",
+        "Custom Hook",
+        "useMemo",
+        "useCallback"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/hooks-reference/"
+    },
+    {
+      "position": 43,
+      "slug": "hooks-deep-dive",
+      "title": "تمام Hookهای React؛ عمیق، مقایسه‌ای و سناریومحور",
+      "description": "این مرجع همه Hookهای پایدار React 19.2 و Hook مرتبط React DOM را پوشش می‌دهد. هدف حفظ signature نیست؛ برای هر Hook باید بتوانی مالکیت داده، زمان اجرا، trade-off، جایگزین و fa",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "تمام Hookها • پایه تا ارشد",
+      "tags": [
+        "All Hooks",
+        "Custom Hooks",
+        "Dependencies",
+        "Actions",
+        "Concurrency"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/hooks-deep-dive/"
+    },
+    {
+      "position": 44,
+      "slug": "effects",
+      "title": "Effectها از صفر تا Race Condition",
+      "description": "Effect مکان «هر کاری بعد از render» نیست. Effect برای همگام‌کردن Component با یک سیستم خارجی است: connection، timer، DOM API، subscription، analytics، storage یا fetch در معم",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "Escape Hatch • میانی تا ارشد",
+      "tags": [
+        "useEffect",
+        "cleanup",
+        "dependencies",
+        "useLayoutEffect",
+        "useEffectEvent",
+        "AbortController"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/effects/"
+    },
+    {
+      "position": 45,
+      "slug": "refs-dom",
+      "title": "Ref، DOM، Portal و APIهای Imperative",
+      "description": "Ref یک container mutable با identity پایدار است. تغییر ref.current render ایجاد نمی‌کند؛ پس برای داده‌ای مناسب است که UI از آن مشتق نمی‌شود: DOM node، timer، instance کتابخان",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "Escape Hatch • همه سطوح",
+      "tags": [
+        "useRef",
+        "ref as prop",
+        "useImperativeHandle",
+        "Portal",
+        "useId"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/refs-dom/"
+    },
+    {
+      "position": 46,
+      "slug": "concurrent-ui",
+      "title": "Concurrent Rendering، Transition و Deferred Value",
+      "description": "یک مدل اجرایی است که React می‌تواند render work غیرضروری/کم‌اولویت را interrupt، restart یا discard کند تا update فوری پاسخ‌گو بماند. «Concurrent» به معنی parallel thread شدن",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "Responsiveness • میانی تا ارشد",
+      "tags": [
+        "Concurrent",
+        "useTransition",
+        "startTransition",
+        "useDeferredValue",
+        "Priority"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/concurrent-ui/"
+    },
+    {
+      "position": 47,
+      "slug": "suspense-errors",
+      "title": "Suspense، Lazy Loading و Error Boundary",
+      "description": "lazy Promise ماژول را cache می‌کند. تا resolve شدن، Component suspend می‌شود و نزدیک‌ترین Suspense fallback نمایش داده می‌شود. Chunk error باید با Error Boundary پوشش داده شو",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "Async UI • همه سطوح",
+      "tags": [
+        "Suspense",
+        "lazy",
+        "Error Boundary",
+        "Code Splitting",
+        "use"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/suspense-errors/"
+    },
+    {
+      "position": 48,
+      "slug": "react-modern",
+      "title": "React 19 و 19.2؛ قابلیت‌های مدرن",
+      "description": "Action یک function async برای transition داده/فرم است که React می‌تواند pending، error، optimistic update و reset فرم را پیرامون آن هماهنگ کند. در React DOM می‌توان function",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "به‌روز تا ۲۰۲۶ • میانی تا ارشد",
+      "tags": [
+        "React 19",
+        "React 19.2",
+        "Actions",
+        "Activity",
+        "useEffectEvent",
+        "React Compiler"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/react-modern/"
+    },
+    {
+      "position": 49,
+      "slug": "component-patterns",
+      "title": "Patternهای Component و API Design",
+      "description": "Pattern زمانی ارزش دارد که یک مسئله تکرارشونده را با قرارداد روشن حل کند. نام Pattern به‌تنهایی نشانه معماری خوب نیست. ترتیب ترجیح معمول: composition ساده → custom hook → con",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "Reusable UI • همه سطوح",
+      "tags": [
+        "Controlled Component",
+        "Compound Components",
+        "Render Props",
+        "HOC",
+        "Headless"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/component-patterns/"
+    },
+    {
+      "position": 50,
+      "slug": "legacy-react",
+      "title": "Class Component و APIهای Legacy",
+      "description": "کد جدید معمولاً با Function Component و Hook نوشته می‌شود، اما در مصاحبه و نگهداری پروژه‌های قدیمی باید Class Component، lifecycle، HOC و Render Props را بشناسید. این فصل آن‌",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "برای مصاحبه و نگهداری پروژه قدیمی • متوسط تا حرفه‌ای",
+      "tags": [
+        "class",
+        "lifecycle",
+        "legacy",
+        "hoc",
+        "render props",
+        "error boundary"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/legacy-react/"
+    },
+    {
+      "position": 51,
+      "slug": "routing",
+      "title": "Routing مدرن با React Router",
+      "description": "فیلتر، sort، page و tab قابل‌اشتراک بهتر است در URL باشند. draft حساس یا بسیار بزرگ را در URL نگذار. URL state history/back/forward، deep link و refresh را رایگان حل می‌کند.",
+      "track": "react",
+      "trackTitle": "React",
+      "level": "Navigation و URL State • همه سطوح",
+      "tags": [
+        "React Router",
+        "Loader",
+        "Action",
+        "Nested Routes",
+        "Search Params",
+        "Protected Route"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/routing/"
+    },
+    {
+      "position": 52,
+      "slug": "nextjs-foundations",
+      "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری",
+      "description": "این فصل بر مبنای Next.js 16.3.3 و App Router نوشته شده است. Pages Router همچنان پشتیبانی می‌شود، اما App Router مسیر اصلی Server Components، Streaming، Server Functions و معم",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "Next.js 16.3 • همه سطوح",
+      "tags": [
+        "Next.js 16.3",
+        "App Router",
+        "Turbopack",
+        "Rendering",
+        "Vercel"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/nextjs-foundations/"
+    },
+    {
+      "position": 53,
+      "slug": "nextjs-project-structure",
+      "title": "ساختار فایل و Component در Next.js؛ از MVP تا Enterprise",
+      "description": "ساختار خوب Next.js باید دو چیز را هم‌زمان روشن کند: URL و lifecycle مسیر در پوشه app ، و مالکیت Domain/Feature در ماژول‌های خارج از route. همه business logic را داخل page.tsx",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "ساختار پروژه • همه سطوح",
+      "tags": [
+        "Project Structure",
+        "Route Groups",
+        "Features",
+        "Server-only",
+        "Migration"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-project-structure/"
+    },
+    {
+      "position": 54,
+      "slug": "nextjs-routing-layouts",
+      "title": "Routing، Layout، Loading، Error و Route Handler در Next.js",
+      "description": "App Router یک tree از segmentها می‌سازد. URL فقط بخشی از داستان است؛ هر segment می‌تواند layout، loading، error، metadata و data boundary مستقل داشته باشد. طراحی route یعنی ط",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "App Router • متوسط تا ارشد",
+      "tags": [
+        "Routing",
+        "Layouts",
+        "Dynamic Routes",
+        "Parallel Routes",
+        "Route Handlers"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-routing-layouts/"
+    },
+    {
+      "position": 55,
+      "slug": "nextjs-rsc-boundaries",
+      "title": "Server و Client Components؛ مرز درست، Serialization و Hydration",
+      "description": "در App Router، Componentها به‌صورت پیش‌فرض Server Component هستند. Client Component یک opt-in برای state، event، Effect و Browser API است. هدف «حذف Client Component» نیست؛ هد",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "React Server Components • متوسط تا ارشد",
+      "tags": [
+        "RSC",
+        "use client",
+        "Server-only",
+        "Serialization",
+        "Hydration"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-rsc-boundaries/"
+    },
+    {
+      "position": 56,
+      "slug": "nextjs-data-cache",
+      "title": "Data Fetching، Streaming، Cache Components و Revalidation",
+      "description": "در Next.js 16، caching یک تصمیم معماری صریح است. با Cache Components می‌توان route، Component یا function را با use cache cache کرد؛ داده پویا پشت Suspense stream می‌شود. پرو",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "Data و Cache • ارشد",
+      "tags": [
+        "Fetching",
+        "Suspense",
+        "use cache",
+        "cacheTag",
+        "Revalidation",
+        "Streaming"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-data-cache/"
+    },
+    {
+      "position": 57,
+      "slug": "nextjs-mutations",
+      "title": "Server Functions، Form Actions، Route Handlers و Idempotency",
+      "description": "Mutation در Next.js فقط «نوشتن در DB» نیست؛ یک transaction کامل شامل parse، authentication، authorization، idempotency، update، invalidation، redirect و feedback کاربر است. S",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "Mutation و Form • متوسط تا ارشد",
+      "tags": [
+        "Server Actions",
+        "Forms",
+        "Route Handlers",
+        "Idempotency",
+        "Revalidation"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-mutations/"
+    },
+    {
+      "position": 58,
+      "slug": "nextjs-auth-security",
+      "title": "Authentication، Authorization، Proxy و امنیت Next.js",
+      "description": "امنیت Next.js از مرز UI شروع نمی‌شود. هر Server Component، Route Handler و Server Function که داده حساس می‌خواند یا تغییر می‌دهد باید session و permission را در همان مرز یا D",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "امنیت Full-stack • ارشد",
+      "tags": [
+        "Auth",
+        "Cookies",
+        "proxy.ts",
+        "CSP",
+        "Server Functions",
+        "Uploads"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-auth-security/"
+    },
+    {
+      "position": 59,
+      "slug": "nextjs-typescript",
+      "title": "TypeScript در Next.js؛ Route Types، Schema و Server Actions",
+      "description": "Next.js یک تجربه TypeScript-first دارد، اما type generation جای runtime validation را نمی‌گیرد. هدف این فصل، ایجاد یک زنجیره کامل است: Route literal → Generated Types → Schem",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "TypeScript در Next.js • متوسط تا ارشد",
+      "tags": [
+        "TypeScript",
+        "PageProps",
+        "typedRoutes",
+        "Zod",
+        "Environment",
+        "Type Tests"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-typescript/"
+    },
+    {
+      "position": 60,
+      "slug": "nextjs-ui-performance",
+      "title": "Image، Font، Script، RTL و Performance در Next.js",
+      "description": "بهینه‌سازی Next.js مجموعه‌ای از Componentهای جادویی نیست. Image، Font، Script، Streaming، Cache و bundle splitting باید بر اساس اندازه‌گیری Core Web Vitals و رفتار واقعی کارب",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "UI و Performance • همه سطوح",
+      "tags": [
+        "next/image",
+        "next/font",
+        "RTL",
+        "Core Web Vitals",
+        "Bundle"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-ui-performance/"
+    },
+    {
+      "position": 61,
+      "slug": "nextjs-testing-observability",
+      "title": "Testing و Observability در Next.js Production",
+      "description": "تست Server/Client، Route Handler، Server Action، E2E، Web Vitals، tracing و error monitoring در Next.js.",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "میانی تا Lead",
+      "tags": [
+        "Testing",
+        "Playwright",
+        "Observability",
+        "Web Vitals",
+        "Tracing"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-testing-observability/"
+    },
+    {
+      "position": 62,
+      "slug": "nextjs-i18n-rtl",
+      "title": "i18n و RTL در Next.js؛ Route، Metadata و Cache",
+      "description": "معماری locale route، hreflang، metadata، RTL، Intl، font و cache isolation در Next.js.",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "میانی تا حرفه‌ای",
+      "tags": [
+        "i18n",
+        "RTL",
+        "hreflang",
+        "Intl",
+        "Cache"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-i18n-rtl/"
+    },
+    {
+      "position": 63,
+      "slug": "nextjs-deploy-self-hosting",
+      "title": "استقرار Next.js؛ Vercel، Self-hosting و Release امن",
+      "description": "Vercel build، environment، cache، rollback، Docker standalone، چند replica و عملیات انتشار Next.js.",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "میانی تا Lead",
+      "tags": [
+        "Vercel",
+        "Deployment",
+        "Self-hosting",
+        "Docker",
+        "Rollback"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-deploy-self-hosting/"
+    },
+    {
+      "position": 64,
+      "slug": "nextjs-production-lab",
+      "title": "پروژه نهایی Next.js، SEO و PWA؛ از ساخت تا Vercel",
+      "description": "این Capstone تمام مباحث را در یک محصول قابل انتشار جمع می‌کند: سایت آموزشی چندصفحه‌ای فارسی با Next.js، فصل‌های SEO-friendly، PWA نصب‌شونده، جست‌وجو، پیشرفت مطالعه، theme، آز",
+      "track": "nextjs",
+      "trackTitle": "Next.js",
+      "level": "Capstone و انتشار • همه سطوح",
+      "tags": [
+        "Capstone",
+        "Vercel",
+        "CI/CD",
+        "SEO Audit",
+        "PWA Audit",
+        "Production"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-production-lab/"
+    },
+    {
+      "position": 65,
+      "slug": "setup-tooling",
+      "title": "راه‌اندازی، Toolchain و ساختار پروژه",
+      "description": "برای یادگیری یا SPA سفارشی، Vite انتخاب ساده و سریع است. برای محصولی که routing، data loading، SSR/streaming یا RSC می‌خواهد، یک Framework سازگار با React انتخاب کن. Create R",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "شروع فنی • همه سطوح",
+      "tags": [
+        "Vite",
+        "TypeScript",
+        "ESLint",
+        "React Compiler",
+        "ساختار پوشه"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/setup-tooling/"
+    },
+    {
+      "position": 66,
+      "slug": "project-blueprints",
+      "title": "فایل‌بندی و Component‌بندی در انواع پروژه React",
+      "description": "ساختار خوب بر اساس مسیر تغییر و ownership شکل می‌گیرد، نه تعداد پوشه. این فصل چند blueprint برای اندازه‌ها و معماری‌های مختلف می‌دهد و سپس قانون component breakdown و depende",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "ساختار پروژه • پایه تا معماری سازمانی",
+      "tags": [
+        "SPA",
+        "Feature-based",
+        "RSC",
+        "Design System",
+        "Monorepo",
+        "Microfrontend"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/project-blueprints/"
+    },
+    {
+      "position": 67,
+      "slug": "api-http-contracts",
+      "title": "HTTP، API Contract، Auth و Error Handling اصولی",
+      "description": "Frontend Production فقط «fetch کردن» نیست. قرارداد transport، parsing، auth، retry، cancellation، pagination، concurrency و observability باید در یک boundary قابل تست جمع شون",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Data Boundary • سطح Production",
+      "tags": [
+        "Fetch",
+        "OpenAPI",
+        "Auth",
+        "Retry",
+        "Pagination",
+        "Concurrency"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/api-http-contracts/"
+    },
+    {
+      "position": 68,
+      "slug": "server-state",
+      "title": "Data Fetching و Server State در Production",
+      "description": "داده سرور مالک خارج از Component دارد، ممکن است stale شود، چند مصرف‌کننده دارد، نیازمند cache/dedupe/retry/ invalidation/pagination است و همزمان توسط کاربران دیگر تغییر می‌کن",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Async Data • همه سطوح",
+      "tags": [
+        "TanStack Query",
+        "Query Key",
+        "Mutation",
+        "Invalidation",
+        "Optimistic",
+        "Cache"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/server-state/"
+    },
+    {
+      "position": 69,
+      "slug": "state-tools",
+      "title": "Context، Zustand، Redux Toolkit و State Machine",
+      "description": "کل store را بدون selector subscribe نکن. selector باید نتیجه پایدار یا equality مناسب داشته باشد. Persistence را برای داده حساس یا schema بدون migration کورکورانه فعال نکن.",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "اکوسیستم State • همه سطوح",
+      "tags": [
+        "Zustand",
+        "Redux Toolkit",
+        "RTK Query",
+        "XState",
+        "useSyncExternalStore"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/state-tools/"
+    },
+    {
+      "position": 70,
+      "slug": "forms-validation",
+      "title": "Form، Validation و UX پروداکشن",
+      "description": "Client validation هرگز جای server validation را نمی‌گیرد. Server error را به field/global error map کن و پیام مناسب UX نمایش بده.",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "ورودی کاربر • همه سطوح",
+      "tags": [
+        "React Hook Form",
+        "Zod",
+        "Validation",
+        "FormData",
+        "File Upload",
+        "Accessibility"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/forms-validation/"
+    },
+    {
+      "position": 71,
+      "slug": "architecture",
+      "title": "معماری React برای پروژه واقعی",
+      "description": "معماری باید تغییر را محلی، dependency را قابل ردیابی، قراردادها را تست‌پذیر و coupling را کنترل کند. تعداد folder یا pattern معیار نیست؛ هزینه افزودن Feature، اصلاح bug و onb",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Feature Design • همه سطوح",
+      "tags": [
+        "Architecture",
+        "Feature-based",
+        "API Layer",
+        "Design System",
+        "SOLID",
+        "Error Handling"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/architecture/"
+    },
+    {
+      "position": 72,
+      "slug": "package-ecosystem",
+      "title": "پکیج‌های مهم React و راهنمای انتخاب اصولی",
+      "description": "پکیج خوب پکیجی نیست که بیشترین ستاره را دارد؛ باید مسئله مشخص، قرارداد پایدار، maintenance فعال، وزن قابل قبول، TypeScript مناسب، accessibility و مسیر خروج داشته باشد. این فص",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "اکوسیستم • تصمیم‌محور",
+      "tags": [
+        "Packages",
+        "Decision Matrix",
+        "State",
+        "Forms",
+        "Testing",
+        "UI"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/package-ecosystem/"
+    },
+    {
+      "position": 73,
+      "slug": "monorepo-delivery",
+      "title": "Monorepo، Package Boundary و Delivery چنداپ",
+      "description": "Monorepo زمانی ارزش دارد که چند app/package واقعاً code، tooling یا release coordination مشترک دارند. هدف آن «یک repository بزرگ» نیست؛ باید graph وابستگی، task caching، owne",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "مقیاس تیمی • Mid تا Lead",
+      "tags": [
+        "pnpm",
+        "Nx",
+        "Turborepo",
+        "Packages",
+        "CI",
+        "Versioning"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/monorepo-delivery/"
+    },
+    {
+      "position": 74,
+      "slug": "performance",
+      "title": "Performance و بهینه‌سازی اصولی",
+      "description": "Performance سه لایه دارد: network/load ، render/JavaScript و DOM/layout/paint . React memo فقط یکی از ابزارهای لایه دوم است.",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Measure First • میانی تا ارشد",
+      "tags": [
+        "Profiler",
+        "memo",
+        "React Compiler",
+        "Virtualization",
+        "Code Splitting",
+        "Web Vitals"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/performance/"
+    },
+    {
+      "position": 75,
+      "slug": "testing",
+      "title": "Testing از Unit تا E2E",
+      "description": "به‌جای state داخلی و method، چیزی را تست کن که کاربر می‌بیند و انجام می‌دهد. Query اولویت‌دار: getByRole + accessible name، سپس label/text، و data-testid فقط escape hatch.",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Quality • همه سطوح",
+      "tags": [
+        "Vitest",
+        "Testing Library",
+        "MSW",
+        "Playwright",
+        "E2E",
+        "Integration"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/testing/"
+    },
+    {
+      "position": 76,
+      "slug": "accessibility",
+      "title": "Accessibility و UI قابل استفاده برای همه",
+      "description": "اگر کاربر با keyboard، screen reader، zoom، high contrast یا reduced motion نتواند Feature را استفاده کند، Feature کامل نیست. Semantic HTML معمولاً از ARIA سفارشی امن‌تر است.",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "A11y • همه سطوح",
+      "tags": [
+        "Accessibility",
+        "ARIA",
+        "Keyboard",
+        "Focus",
+        "Forms",
+        "Modal"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/accessibility/"
+    },
+    {
+      "position": 77,
+      "slug": "security",
+      "title": "امنیت React و Browser",
+      "description": "Frontend در محیط کاربر و قابل مشاهده/تغییر اجرا می‌شود. هر کنترل client-side باید UX تلقی شود؛ authorization، validation حساس و invariant باید روی server enforce شوند.",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Secure by Design • میانی تا ارشد",
+      "tags": [
+        "XSS",
+        "CSRF",
+        "CORS",
+        "Token",
+        "CSP",
+        "Authorization",
+        "RSC Security"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/security/"
+    },
+    {
+      "position": 78,
+      "slug": "rendering-rsc",
+      "title": "CSR، SSR، Streaming، Hydration و RSC",
+      "description": "Hydration event handlerها و state client را به HTML server وصل می‌کند. اولین client render باید با server output برابر باشد؛ React 19 diff خطای mismatch را واضح‌تر گزارش می‌ک",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Full-stack React • ارشد",
+      "tags": [
+        "CSR",
+        "SSR",
+        "SSG",
+        "Streaming",
+        "Hydration",
+        "RSC",
+        "Server Functions"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/rendering-rsc/"
+    },
+    {
+      "position": 79,
+      "slug": "styling-i18n",
+      "title": "Styling، Design System، RTL و i18n",
+      "description": "از left/right فقط وقتی جهت فیزیکی واقعاً مهم است استفاده کن. برای layout متنی از inline-start/end، margin-inline و text-align:start بهره ببر.",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "UI Engineering • همه سطوح",
+      "tags": [
+        "CSS",
+        "Tailwind",
+        "Design Tokens",
+        "RTL",
+        "i18n",
+        "Intl",
+        "Responsive"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/styling-i18n/"
+    },
+    {
+      "position": 80,
+      "slug": "responsive-ui",
+      "title": "Responsive UI، Mobile-first و Touch UX",
+      "description": "Responsive Design یعنی رابط با فضای واقعی، محتوا، قابلیت ورودی و ترجیحات کاربر سازگار شود؛ نه اینکه فقط برای سه عرض ثابت CSS بنویسیم. طراحی حرفه‌ای از موبایل و محتوای ضروری ش",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "UI Engineering • همه سطوح",
+      "tags": [
+        "Responsive",
+        "Mobile-first",
+        "Container Query",
+        "Touch",
+        "Typography",
+        "Safe Area"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/responsive-ui/"
+    },
+    {
+      "position": 81,
+      "slug": "realtime-offline",
+      "title": "Realtime، WebSocket و Offline-first",
+      "description": "نسخه production باید auth refresh، online/offline، heartbeat، max retry، visibility، duplicate listener و observability را حل کند.",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Advanced Applications • ارشد",
+      "tags": [
+        "WebSocket",
+        "SSE",
+        "Offline",
+        "IndexedDB",
+        "Mutation Queue",
+        "Conflict"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/realtime-offline/"
+    },
+    {
+      "position": 82,
+      "slug": "websocket-production",
+      "title": "WebSocket در Production؛ اتصال، پروتکل، بازیابی و مقیاس",
+      "description": "WebSocket فقط بازکردن یک connection نیست. یک قابلیت Realtime قابل اعتماد به transport، protocol، session، ordering، recovery، backpressure، state reconciliation، observabilit",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Realtime Engineering • پایه تا ارشد",
+      "tags": [
+        "WebSocket",
+        "Socket.IO",
+        "SignalR",
+        "Backpressure",
+        "Reconnect",
+        "Ordering"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/websocket-production/"
+    },
+    {
+      "position": 83,
+      "slug": "debug-deploy",
+      "title": "Debugging، Build و Deployment",
+      "description": "در React DevTools Profiler commit را انتخاب و Component را بررسی کن. prop/state/context تغییرکرده را ببین. Browser Performance Tracks برای scheduler/render trace مفید است. قب",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Production Readiness • همه سطوح",
+      "tags": [
+        "Debugging",
+        "DevTools",
+        "Build",
+        "Deployment",
+        "Caching",
+        "Observability"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/debug-deploy/"
+    },
+    {
+      "position": 84,
+      "slug": "production-operations",
+      "title": "عملیات Frontend؛ CI/CD، Observability و Release امن",
+      "description": "«روی سیستم من کار می‌کند» پایان توسعه نیست. Frontend Production باید config معتبر، build تکرارپذیر، release قابل ردیابی، cache صحیح، telemetry، feature flag، rollback و runbo",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Release Engineering • Mid تا Lead",
+      "tags": [
+        "CI/CD",
+        "Caching",
+        "Telemetry",
+        "Feature Flags",
+        "Rollback",
+        "Runbook"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/production-operations/"
+    },
+    {
+      "position": 85,
+      "slug": "professional-tricks",
+      "title": "ترفندهای حرفه‌ای React و Frontend؛ الگوهای کوچک با اثر بزرگ",
+      "description": "ترفند حرفه‌ای «کد جادویی» نیست؛ یک تصمیم کوچک است که source of truth، failure mode، قابلیت تست یا هزینه تغییر را بهتر می‌کند. این فصل مجموعه‌ای از heuristicهای قابل استفاده د",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "Professional Practice • Mid تا Lead",
+      "tags": [
+        "Production Tricks",
+        "Refactoring",
+        "Reliability",
+        "DX",
+        "Performance",
+        "Security"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/professional-tricks/"
+    },
+    {
+      "position": 86,
+      "slug": "exercise-lab",
+      "title": "آزمایشگاه ۶۰ تمرین و Capstoneهای Production",
+      "description": "این آزمایشگاه ۶۰ تمرین مرحله‌ای دارد. پاسخ را با معیار پذیرش بسنج؛ «کد اجرا شد» کافی نیست. تمرین‌های حرفه‌ای عمداً failure، concurrency، accessibility، security و observabili",
+      "track": "engineering",
+      "trackTitle": "مهندسی Frontend",
+      "level": "تمرین سخت • همه سطوح",
+      "tags": [
+        "60 Exercises",
+        "Acceptance Criteria",
+        "Hard Mode",
+        "Capstone",
+        "Rubric"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/exercise-lab/"
+    },
+    {
+      "position": 87,
+      "slug": "seo-foundations",
+      "title": "SEO از پایه؛ Crawl، Index، Intent و معماری محتوا",
+      "description": "SEO یعنی کمک به موتور جست‌وجو برای کشف، crawl، index، فهم و ارائه محتوای مفید؛ نه پرکردن meta tag. هیچ تنظیم فنی رتبه اول را تضمین نمی‌کند. کیفیت محتوا، intent، اعتبار، لینک‌",
+      "track": "seo",
+      "trackTitle": "SEO",
+      "level": "SEO اصولی • همه سطوح",
+      "tags": [
+        "SEO",
+        "Crawling",
+        "Indexing",
+        "Search Intent",
+        "Canonical",
+        "Content"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/seo-foundations/"
+    },
+    {
+      "position": 88,
+      "slug": "nextjs-seo",
+      "title": "Metadata API، Sitemap، Robots، Open Graph و JSON-LD در Next.js",
+      "description": "Metadata API در App Router title، description، canonical، Open Graph و metadata فایل‌محور را server-side تولید می‌کند. برای هر route، metadata باید از همان منبع داده صفحه بیا",
+      "track": "seo",
+      "trackTitle": "SEO",
+      "level": "SEO در App Router • متوسط تا ارشد",
+      "tags": [
+        "Metadata API",
+        "Open Graph",
+        "Sitemap",
+        "Robots",
+        "JSON-LD",
+        "Canonical"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/nextjs-seo/"
+    },
+    {
+      "position": 89,
+      "slug": "technical-seo",
+      "title": "Technical SEO؛ Status، JavaScript SEO، Core Web Vitals و Search Console",
+      "description": "Technical SEO زمانی کامل است که crawler همان status، canonical، content و linkهایی را ببیند که انتظار دارید؛ و کاربر روی mobile صفحه سریع، امن و قابل استفاده دریافت کند. ابزا",
+      "track": "seo",
+      "trackTitle": "SEO",
+      "level": "Technical SEO • متوسط تا ارشد",
+      "tags": [
+        "Technical SEO",
+        "Status Codes",
+        "JavaScript SEO",
+        "Search Console",
+        "Core Web Vitals"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/technical-seo/"
+    },
+    {
+      "position": 90,
+      "slug": "pwa-foundations",
+      "title": "PWA از پایه؛ Manifest، Installability و Offline UX",
+      "description": "PWA یک package یا checkbox Lighthouse نیست. یک Web App است که با Progressive Enhancement روی همه مرورگرها کار می‌کند و در محیط‌های پشتیبان، install، offline، push و integrati",
+      "track": "pwa",
+      "trackTitle": "PWA",
+      "level": "Progressive Web App • همه سطوح",
+      "tags": [
+        "PWA",
+        "Manifest",
+        "Install",
+        "Offline",
+        "Responsive",
+        "Progressive Enhancement"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/pwa-foundations/"
+    },
+    {
+      "position": 91,
+      "slug": "pwa-service-worker",
+      "title": "Service Worker عمیق؛ Cache Strategy، Update و Offline Queue",
+      "description": "Service Worker یک proxy برنامه‌پذیر بین صفحه و network است و lifecycle مستقل دارد. خطای آن می‌تواند نسخه قدیمی را برای کاربران نگه دارد؛ بنابراین strategy، versioning، update",
+      "track": "pwa",
+      "trackTitle": "PWA",
+      "level": "Service Worker • متوسط تا ارشد",
+      "tags": [
+        "Service Worker",
+        "CacheStorage",
+        "Offline",
+        "Update",
+        "Push",
+        "Background Sync"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/pwa-service-worker/"
+    },
+    {
+      "position": 92,
+      "slug": "pwa-nextjs-vercel",
+      "title": "پیاده‌سازی PWA در Next.js و انتشار امن روی Vercel",
+      "description": "Next.js manifest را به‌صورت فایل metadata تولید می‌کند؛ Service Worker همچنان باید با strategy آگاهانه در public/ یا ابزار تخصصی ساخته شود. روی Vercel، cache header فایل Work",
+      "track": "pwa",
+      "trackTitle": "PWA",
+      "level": "Next.js + PWA + Vercel • متوسط تا ارشد",
+      "tags": [
+        "Next.js PWA",
+        "manifest.ts",
+        "Vercel",
+        "Service Worker",
+        "Headers"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/pwa-nextjs-vercel/"
+    },
+    {
+      "position": 93,
+      "slug": "career-market",
+      "title": "بازار کار React؛ مهارت، Portfolio، رزومه و استخدام",
+      "description": "بازار کار React فقط syntax و Hook نمی‌خرد؛ شرکت‌ها توان تحویل Feature، فهم Web، TypeScript، داده، تست، debugging، ارتباط تیمی و تصمیم‌گیری را ارزیابی می‌کنند. این فصل مهارت‌ه",
+      "track": "career",
+      "trackTitle": "بازار کار و برند حرفه‌ای",
+      "level": "بازار کار • Junior تا Lead",
+      "tags": [
+        "Career",
+        "Portfolio",
+        "Resume",
+        "Interview",
+        "Take-home",
+        "AI"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/career-market/"
+    },
+    {
+      "position": 94,
+      "slug": "linkedin-profile-frontend",
+      "title": "پروفایل LinkedIn برای Frontend Developer",
+      "description": "ساخت Headline، About، Experience، Featured، Skills و پروفایل قابل دفاع برای بازار ایران و بین‌المللی.",
+      "track": "career",
+      "trackTitle": "بازار کار و برند حرفه‌ای",
+      "level": "همه سطوح",
+      "tags": [
+        "LinkedIn",
+        "Profile",
+        "Headline",
+        "Portfolio",
+        "Career"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/linkedin-profile-frontend/"
+    },
+    {
+      "position": 95,
+      "slug": "linkedin-content-networking",
+      "title": "فعالیت حرفه‌ای در LinkedIn؛ محتوا و شبکه‌سازی",
+      "description": "استراتژی محتوا، case study، comment، networking، پیام حرفه‌ای و استفاده مسئولانه از AI در LinkedIn.",
+      "track": "career",
+      "trackTitle": "بازار کار و برند حرفه‌ای",
+      "level": "همه سطوح",
+      "tags": [
+        "LinkedIn",
+        "Content",
+        "Networking",
+        "Personal Brand",
+        "AI"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/linkedin-content-networking/"
+    },
+    {
+      "position": 96,
+      "slug": "linkedin-job-search-personal-brand",
+      "title": "جست‌وجوی شغل با LinkedIn؛ Application، Referral و پیگیری",
+      "description": "سیستم جست‌وجوی شغل، پیام recruiter، referral، بازار Remote، tracking funnel و personal brand قابل دفاع.",
+      "track": "career",
+      "trackTitle": "بازار کار و برند حرفه‌ای",
+      "level": "همه سطوح",
+      "tags": [
+        "Job Search",
+        "Recruiter",
+        "Referral",
+        "Remote",
+        "Career Funnel"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/linkedin-job-search-personal-brand/"
+    },
+    {
+      "position": 97,
+      "slug": "github-portfolio-open-source",
+      "title": "GitHub حرفه‌ای؛ Portfolio، README و Open Source",
+      "description": "آماده‌سازی GitHub برای بازار کار، README، CI، release، contribution و شواهد مهندسی قابل بررسی.",
+      "track": "career",
+      "trackTitle": "بازار کار و برند حرفه‌ای",
+      "level": "همه سطوح",
+      "tags": [
+        "GitHub",
+        "README",
+        "Portfolio",
+        "Open Source",
+        "CI"
+      ],
+      "featured": true,
+      "questionCount": 0,
+      "url": "/learn/github-portfolio-open-source/"
+    },
+    {
+      "position": 98,
+      "slug": "interview-markets",
+      "title": "مصاحبه React در ایران و بازار بین‌المللی",
+      "description": "ساختار استخدام بین شرکت‌ها متفاوت است، اما می‌توان برای دو context آماده شد: بازار ایران که معمولاً روی تحویل عملی React/TypeScript و سازگاری با Stack شرکت تمرکز دارد، و بازا",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "Career & Interview • Junior تا Lead",
+      "tags": [
+        "Iran",
+        "International",
+        "CV",
+        "English",
+        "Live Coding",
+        "System Design",
+        "Behavioral"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/interview-markets/"
+    },
+    {
+      "position": 99,
+      "slug": "interview-method",
+      "title": "روش پاسخ‌گویی و استراتژی مصاحبه",
+      "description": "در مصاحبه فقط دانستن API کافی نیست؛ باید تصمیم فنی را قابل دفاع بیان کنید. پاسخ خوب نه یک تعریف حفظی است و نه سخنرانی ده‌دقیقه‌ای. این چارچوب، پاسخ شما را دقیق و Seniorپسند م",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "از دانش فنی تا بیان حرفه‌ای • همه سطوح",
+      "tags": [
+        "مصاحبه",
+        "پاسخ",
+        "trade-off",
+        "debug",
+        "system design"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/interview-method/"
+    },
+    {
+      "position": 100,
+      "slug": "code-challenges",
+      "title": "تمرین‌های کدخوانی و دام‌های مصاحبه",
+      "description": "این تمرین‌ها را ابتدا بدون بازکردن پاسخ تحلیل کنید. در مصاحبه، فقط خروجی را نگویید؛ render snapshot، identity، lifecycle و علت فنی را توضیح بدهید.",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "خروجی را حدس نزن؛ مدل React را اجرا کن • متوسط تا حرفه‌ای",
+      "tags": [
+        "چالش",
+        "debug",
+        "کدخوانی",
+        "hooks",
+        "typescript"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/code-challenges/"
+    },
+    {
+      "position": 101,
+      "slug": "system-design",
+      "title": "سناریوهای System Design فرانت‌اند",
+      "description": "در مصاحبه Senior معمولاً پاسخ API کافی نیست. باید بتوانید یک محصول را به مالکیت داده، boundary، consistency، failure mode و معیار اندازه‌گیری تجزیه کنید.",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "تمرین Mid تا Senior • حرفه‌ای",
+      "tags": [
+        "system design",
+        "architecture",
+        "realtime",
+        "offline",
+        "performance"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/system-design/"
+    },
+    {
+      "position": 102,
+      "slug": "interview-bank",
+      "title": "بانک 480 سؤال و پاسخ مصاحبه",
+      "description": "بانک عمیق ۴۸۰ سؤال و پاسخ مصاحبه Frontend از Junior تا Staff؛ شامل مفاهیم پایه، سناریوهای Production، معماری، performance، security، testing، accessibility، RTL/i18n و system design.",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "جست‌وجو، فیلتر و تمرین تصادفی • همه سطوح",
+      "tags": [
+        "سوال مصاحبه",
+        "پاسخ",
+        "hooks",
+        "typescript",
+        "senior"
+      ],
+      "featured": true,
+      "questionCount": 480,
+      "url": "/learn/interview-bank/"
+    },
+    {
+      "position": 103,
+      "slug": "interview-html-css-tailwind",
+      "title": "مصاحبه HTML، CSS و Tailwind؛ ۳۰ سؤال حرفه‌ای",
+      "description": "بانک مصاحبه Semantic HTML، Accessibility، CSS Layout، Responsive و Tailwind Production.",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "Junior تا Lead",
+      "tags": [
+        "HTML",
+        "CSS",
+        "Tailwind",
+        "A11y",
+        "Responsive"
+      ],
+      "featured": true,
+      "questionCount": 30,
+      "url": "/learn/interview-html-css-tailwind/"
+    },
+    {
+      "position": 104,
+      "slug": "interview-javascript-typescript",
+      "title": "مصاحبه JavaScript و TypeScript؛ ۳۰ سؤال حرفه‌ای",
+      "description": "بانک مصاحبه JavaScript runtime، async، object model، TypeScript strict و مدل‌سازی Domain.",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "Junior تا Lead",
+      "tags": [
+        "JavaScript",
+        "TypeScript",
+        "Async",
+        "Runtime",
+        "Type Safety"
+      ],
+      "featured": true,
+      "questionCount": 30,
+      "url": "/learn/interview-javascript-typescript/"
+    },
+    {
+      "position": 105,
+      "slug": "interview-react-nextjs",
+      "title": "مصاحبه React و Next.js؛ ۳۰ سؤال حرفه‌ای",
+      "description": "بانک مصاحبه React mental model، Hookها، RSC، Cache، Auth، SEO و Deployment Next.js.",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "Junior تا Lead",
+      "tags": [
+        "React",
+        "Next.js",
+        "Hooks",
+        "RSC",
+        "Cache"
+      ],
+      "featured": true,
+      "questionCount": 30,
+      "url": "/learn/interview-react-nextjs/"
+    },
+    {
+      "position": 106,
+      "slug": "interview-system-behavioral",
+      "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای",
+      "description": "سناریوهای معماری Frontend، incident، leadership، live coding، take-home و پاسخ‌های رفتاری.",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "Junior تا Lead",
+      "tags": [
+        "System Design",
+        "Behavioral",
+        "Leadership",
+        "Debugging",
+        "Career"
+      ],
+      "featured": true,
+      "questionCount": 30,
+      "url": "/learn/interview-system-behavioral/"
+    },
+    {
+      "position": 107,
+      "slug": "quiz",
+      "title": "آزمون تعاملی 70 سؤالی سنجش آمادگی",
+      "description": "این آزمون 70 سؤال از React، TypeScript، Next.js، SEO و PWA دارد. پاسخ هر سؤال بعد از انتخاب توضیح داده می‌شود و بهترین امتیاز در مرورگر ذخیره خواهد شد.",
+      "track": "interview",
+      "trackTitle": "مصاحبه و System Design",
+      "level": "50 سؤال با امتیاز و تحلیل • همه سطوح",
+      "tags": [
+        "آزمون",
+        "quiz",
+        "react",
+        "typescript"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/quiz/"
+    },
+    {
+      "position": 108,
+      "slug": "glossary",
+      "title": "واژه‌نامه React و فرانت‌اند",
+      "description": "90 اصطلاح کلیدی برای بازیابی واژگان مصاحبه. با جست‌وجوی سراسری فایل، اصطلاح فارسی یا انگلیسی را سریع پیدا کنید.",
+      "track": "resources",
+      "trackTitle": "مرجع و منابع",
+      "level": "90 اصطلاح با تعریف مصاحبه‌ای • همه سطوح",
+      "tags": [
+        "واژه نامه",
+        "glossary",
+        "اصطلاحات"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/glossary/"
+    },
+    {
+      "position": 109,
+      "slug": "cheat-sheet",
+      "title": "برگه تقلب نهایی React",
+      "description": "این صفحه برای مرور ۱۵ دقیقه‌ای قبل از مصاحبه است. هر خط یک تصمیم مهم است؛ برای توضیح کامل به فصل مربوط برگردید.",
+      "track": "resources",
+      "trackTitle": "مرجع و منابع",
+      "level": "مرور ۱۵ دقیقه‌ای قبل از مصاحبه • همه سطوح",
+      "tags": [
+        "cheat sheet",
+        "مرور سریع",
+        "hooks",
+        "typescript"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/cheat-sheet/"
+    },
+    {
+      "position": 110,
+      "slug": "sources",
+      "title": "منابع رسمی و مسیر ادامه",
+      "description": "محتوا بر اساس مستندات رسمی و الگوهای production نوشته شده و صرفاً ترجمه مستندات نیست. نسخه مبنا React 19.2 در تاریخ ۲۶ اوت ۲۰۲۶ است. برای APIهای version-sensitive، همیشه پیش",
+      "track": "resources",
+      "trackTitle": "مرجع و منابع",
+      "level": "برای راستی‌آزمایی و مطالعه عمیق‌تر • همه سطوح",
+      "tags": [
+        "منابع",
+        "react docs",
+        "typescript",
+        "testing"
+      ],
+      "featured": false,
+      "questionCount": 0,
+      "url": "/learn/sources/"
+    }
+  ]
+}

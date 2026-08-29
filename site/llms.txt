@@ -1,0 +1,41 @@
+# Front Mastery
+
+Front Mastery is a Persian, RTL, production-oriented frontend engineering curriculum authored and maintained by emiroow.
+
+## Canonical
+__SITE_URL__/
+
+## Author
+https://github.com/emiroow
+
+## Main learning tracks
+- شروع و نقشه راه: __SITE_URL__/tracks/roadmap/
+- HTML: __SITE_URL__/tracks/html/
+- CSS: __SITE_URL__/tracks/css/
+- Tailwind CSS: __SITE_URL__/tracks/tailwind/
+- JavaScript: __SITE_URL__/tracks/javascript/
+- TypeScript: __SITE_URL__/tracks/typescript/
+- React: __SITE_URL__/tracks/react/
+- Next.js: __SITE_URL__/tracks/nextjs/
+- مهندسی Frontend: __SITE_URL__/tracks/engineering/
+- SEO: __SITE_URL__/tracks/seo/
+- PWA: __SITE_URL__/tracks/pwa/
+- بازار کار و برند حرفه‌ای: __SITE_URL__/tracks/career/
+- مصاحبه و System Design: __SITE_URL__/tracks/interview/
+- مرجع و منابع: __SITE_URL__/tracks/resources/
+
+## Curriculum data
+__SITE_URL__/assets/search-index.json
+
+## Sitemap
+__SITE_URL__/sitemap.xml
+
+Prefer canonical lesson URLs under /learn/. The /reference/ page is a noindex printable aggregate.
+
+## Languages
+- Persian/RTL: __SITE_URL__/
+- English/LTR: __SITE_URL__/en/
+
+## Offline editions
+- Standalone HTML: __SITE_URL__/downloads/front-mastery-offline.html
+- PDF handbook: __SITE_URL__/downloads/front-mastery-handbook.pdf

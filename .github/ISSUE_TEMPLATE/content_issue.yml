@@ -1,0 +1,24 @@
+name: ایراد یا پیشنهاد محتوا
+about: اصلاح آموزش، مثال یا سؤال مصاحبه
+labels: [content]
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: فصل یا مسیر
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: ایراد، ابهام یا کمبود
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: منبع رسمی یا استدلال پیشنهادی
+  - type: textarea
+    id: proposal
+    attributes:
+      label: پیشنهاد اصلاح

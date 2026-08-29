@@ -1,0 +1,889 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>__SITE_URL__/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/about/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/roadmap/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/html/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/css/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/tailwind/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/javascript/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/typescript/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/react/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/nextjs/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/engineering/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/seo/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/pwa/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/career/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/interview/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/tracks/resources/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/start/</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/mastery-roadmap/</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/html-document-semantics/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/html-forms-validation/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/html-media-responsive/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/html-accessibility-aria/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/html-seo-performance/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/html-production-lab/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/css-cascade-specificity/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/css-box-layout/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/css-flex-grid/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/css-responsive-modern/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/css-architecture-tokens/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/css-motion-accessibility/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/css-debug-performance/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/tailwind-v4-foundations/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/tailwind-responsive-states/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/tailwind-theme-design-system/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/tailwind-component-variants/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/tailwind-nextjs-integration/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/tailwind-production-debug/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/web-platform-foundation/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/javascript-language-core/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/javascript-objects-prototypes/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/javascript-async-concurrency/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/javascript-dom-web-apis/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/javascript-modules-performance-security/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/javascript-deep-dive/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/js-foundation/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/javascript-runtime-boundaries/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/typescript-core/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/typescript-components/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/typescript-state-hooks/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/typescript-advanced/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/typescript-production/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/react-mental-model/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/jsx-components/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/identity-keys/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/state-core/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/events-forms/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/state-ownership/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/hooks-reference/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/hooks-deep-dive/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/effects/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/refs-dom/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/concurrent-ui/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/suspense-errors/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/react-modern/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/component-patterns/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/legacy-react/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/routing/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-foundations/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-project-structure/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-routing-layouts/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-rsc-boundaries/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-data-cache/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-mutations/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-auth-security/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-typescript/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-ui-performance/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-testing-observability/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-i18n-rtl/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-deploy-self-hosting/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-production-lab/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/setup-tooling/</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/project-blueprints/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/api-http-contracts/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/server-state/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/state-tools/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/forms-validation/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/architecture/</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/package-ecosystem/</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/monorepo-delivery/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/performance/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/testing/</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/accessibility/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/security/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/rendering-rsc/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/styling-i18n/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/responsive-ui/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/realtime-offline/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/websocket-production/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/debug-deploy/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/production-operations/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/professional-tricks/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/exercise-lab/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/seo-foundations/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/nextjs-seo/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/technical-seo/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/pwa-foundations/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/pwa-service-worker/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/pwa-nextjs-vercel/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/career-market/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/linkedin-profile-frontend/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/linkedin-content-networking/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/linkedin-job-search-personal-brand/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/github-portfolio-open-source/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/interview-markets/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/interview-method/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/code-challenges/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/system-design/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/interview-bank/</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/interview-html-css-tailwind/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/interview-javascript-typescript/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/interview-react-nextjs/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/interview-system-behavioral/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/quiz/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/glossary/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/cheat-sheet/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/learn/sources/</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>__SITE_URL__/en/</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+<url><loc>__SITE_URL__/en/tracks/roadmap/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/html/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/css/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/tailwind/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/javascript/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/typescript/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/react/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/nextjs/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/engineering/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/seo/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/pwa/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/career/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/interview/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/tracks/resources/</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq><priority>0.84</priority></url>
+<url><loc>__SITE_URL__/en/learn/start/</loc><lastmod>2026-08-29</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/mastery-roadmap/</loc><lastmod>2026-08-29</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/html-document-semantics/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/html-forms-validation/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/html-media-responsive/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/html-accessibility-aria/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/html-seo-performance/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/html-production-lab/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/css-cascade-specificity/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/css-box-layout/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/css-flex-grid/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/css-responsive-modern/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/css-architecture-tokens/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/css-motion-accessibility/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/css-debug-performance/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/tailwind-v4-foundations/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/tailwind-responsive-states/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/tailwind-theme-design-system/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/tailwind-component-variants/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/tailwind-nextjs-integration/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/tailwind-production-debug/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/web-platform-foundation/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/javascript-language-core/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/javascript-objects-prototypes/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/javascript-async-concurrency/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/javascript-dom-web-apis/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/javascript-modules-performance-security/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/javascript-deep-dive/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/js-foundation/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/javascript-runtime-boundaries/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/typescript-core/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/typescript-components/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/typescript-state-hooks/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/typescript-advanced/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/typescript-production/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/react-mental-model/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/jsx-components/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/identity-keys/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/state-core/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/events-forms/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/state-ownership/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/hooks-reference/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/hooks-deep-dive/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/effects/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/refs-dom/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/concurrent-ui/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/suspense-errors/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/react-modern/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/component-patterns/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/legacy-react/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/routing/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-foundations/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-project-structure/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-routing-layouts/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-rsc-boundaries/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-data-cache/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-mutations/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-auth-security/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-typescript/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-ui-performance/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-testing-observability/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-i18n-rtl/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-deploy-self-hosting/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-production-lab/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/setup-tooling/</loc><lastmod>2026-08-29</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/project-blueprints/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/api-http-contracts/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/server-state/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/state-tools/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/forms-validation/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/architecture/</loc><lastmod>2026-08-29</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/package-ecosystem/</loc><lastmod>2026-08-29</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/monorepo-delivery/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/performance/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/testing/</loc><lastmod>2026-08-29</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/accessibility/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/security/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/rendering-rsc/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/styling-i18n/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/responsive-ui/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/realtime-offline/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/websocket-production/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/debug-deploy/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/production-operations/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/professional-tricks/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/exercise-lab/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/seo-foundations/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/nextjs-seo/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/technical-seo/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/pwa-foundations/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/pwa-service-worker/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/pwa-nextjs-vercel/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/career-market/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/linkedin-profile-frontend/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/linkedin-content-networking/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/linkedin-job-search-personal-brand/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/github-portfolio-open-source/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/interview-markets/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/interview-method/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/code-challenges/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/system-design/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/interview-bank/</loc><lastmod>2026-08-29</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/interview-html-css-tailwind/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/interview-javascript-typescript/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/interview-react-nextjs/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/interview-system-behavioral/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/quiz/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/glossary/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/cheat-sheet/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+<url><loc>__SITE_URL__/en/learn/sources/</loc><lastmod>2026-08-27</lastmod><changefreq>monthly</changefreq><priority>0.80</priority></url>
+</urlset>

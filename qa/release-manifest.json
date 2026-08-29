@@ -1,0 +1,49 @@
+{
+  "brand": "Front Mastery",
+  "version": "1.1.0",
+  "releaseDate": "2026-08-29",
+  "author": {
+    "name": "emiroow",
+    "url": "https://github.com/emiroow"
+  },
+  "content": {
+    "lessons": 110,
+    "tracks": 14,
+    "englishLessonRoutes": 110,
+    "englishTrackRoutes": 14,
+    "interviewQuestions": 600,
+    "mainInterviewBankQuestions": 480
+  },
+  "ui": {
+    "palettes": 11,
+    "surfaceStyles": 5,
+    "fontPresets": 7,
+    "languages": ["fa", "en"],
+    "directions": {"fa": "rtl", "en": "ltr"}
+  },
+  "offline": {
+    "standaloneHtml": "site/downloads/front-mastery-offline.html",
+    "standaloneHtmlBytes": 2092808,
+    "pdf": "site/downloads/front-mastery-handbook.pdf",
+    "pdfPages": 57,
+    "pdfBytes": 186536
+  },
+  "validation": {
+    "site": {
+      "ok": true,
+      "stats": {"html":255,"js":5,"css":1,"lessons":110,"tracks":14,"links":16206,"ids":10471,"indexable":251},
+      "errors": [],
+      "warnings": []
+    },
+    "dist": {
+      "ok": true,
+      "stats": {"html":255,"js":5,"css":1,"lessons":110,"tracks":14,"links":16206,"ids":10471,"indexable":251},
+      "errors": [],
+      "warnings": []
+    },
+    "browserQa": {
+      "status": "historical-only",
+      "note": "qa/browser-qa-1.0.0.json belongs to release 1.0.0 and is not claimed as current 1.1.0 browser QA."
+    }
+  }
+}

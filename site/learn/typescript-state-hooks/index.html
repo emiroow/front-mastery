@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html data-density="comfortable" data-font="iran" data-palette="violet" data-surface-style="glass" data-theme="light" dir="rtl" lang="fa"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#6557e8" name="theme-color"/><meta content="light dark" name="color-scheme"/>
+<meta content="برای object خالی {} یا array خالی، type را صریح بده؛ وگرنه inference ممکن است بیش‌ازحد محدود یا مبهم باشد." name="description"/><meta content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" name="robots"/><meta content="emiroow" name="author"/><meta content="emiroow" name="creator"/><meta content="Front Mastery" name="application-name"/><meta content="Front Mastery" name="apple-mobile-web-app-title"/><meta content="yes" name="mobile-web-app-capable"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="black-translucent" name="apple-mobile-web-app-status-bar-style"/>
+<meta content="website" property="og:type"/><meta content="fa_IR" property="og:locale"/><meta content="Front Mastery" property="og:site_name"/><meta content="TypeScript برای State، Context، Ref و Hook | Front Mastery" property="og:title"/><meta content="برای object خالی {} یا array خالی، type را صریح بده؛ وگرنه inference ممکن است بیش‌ازحد محدود یا مبهم باشد." property="og:description"/><meta content="__SITE_URL__/learn/typescript-state-hooks/" property="og:url"/><meta content="__SITE_URL__/og/front-mastery-cover.png" property="og:image"/><meta content="1200" property="og:image:width"/><meta content="630" property="og:image:height"/><meta content="Front Mastery؛ مرجع جامع مهندسی Frontend فارسی" property="og:image:alt"/><meta content="summary_large_image" name="twitter:card"/><meta content="TypeScript برای State، Context، Ref و Hook | Front Mastery" name="twitter:title"/><meta content="برای object خالی {} یا array خالی، type را صریح بده؛ وگرنه inference ممکن است بیش‌ازحد محدود یا مبهم باشد." name="twitter:description"/><meta content="__SITE_URL__/og/front-mastery-cover.png" name="twitter:image"/>
+<link href="https://github.com/emiroow" rel="author"/><link href="/manifest.webmanifest" rel="manifest"/><link href="/icons/favicon-64.png" rel="icon" sizes="64x64" type="image/png"/><link href="/icons/front-mastery.svg" rel="icon" type="image/svg+xml"/><link href="/icons/apple-touch-icon.png" rel="apple-touch-icon"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Estedad:wght@300;400;500;600;700;800&amp;family=Noto+Kufi+Arabic:wght@300;400;500;600;700;800&amp;family=Noto+Naskh+Arabic:wght@400;500;600;700&amp;family=Vazirmatn:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/><link href="/assets/course.css" rel="stylesheet"/><title>TypeScript برای State، Context، Ref و Hook | Front Mastery</title>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"__SITE_URL__/#website","url":"__SITE_URL__/","name":"Front Mastery","inLanguage":"fa-IR","description":"مرجع جامع و پروژه‌محور فارسی مهندسی Frontend؛ از HTML، CSS، Tailwind CSS و JavaScript تا TypeScript، React، Next.js، SEO، PWA، بازار کار و مصاحبه.","publisher":{"@id":"__SITE_URL__/#author"}},{"@type":"Person","@id":"__SITE_URL__/#author","name":"emiroow","url":"https://github.com/emiroow","sameAs":["https://github.com/emiroow"]},{"@type":["TechArticle","LearningResource"],"@id":"__SITE_URL__/learn/typescript-state-hooks/#lesson","url":"__SITE_URL__/learn/typescript-state-hooks/","headline":"TypeScript برای State، Context، Ref و Hook","name":"TypeScript برای State، Context، Ref و Hook","description":"برای object خالی {} یا array خالی، type را صریح بده؛ وگرنه inference ممکن است بیش‌ازحد محدود یا مبهم باشد.","inLanguage":"fa-IR","datePublished":"2026-08-27","dateModified":"2026-08-27","isAccessibleForFree":true,"educationalLevel":"React Types • همه سطوح","learningResourceType":"Lesson","position":33,"isPartOf":{"@id":"__SITE_URL__/#course"},"author":{"@id":"__SITE_URL__/#author"},"publisher":{"@id":"__SITE_URL__/#author"},"image":"__SITE_URL__/og/front-mastery-cover.png"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Front Mastery","item":"__SITE_URL__/"},{"@type":"ListItem","position":2,"name":"TypeScript","item":"__SITE_URL__/tracks/typescript/"},{"@type":"ListItem","position":3,"name":"TypeScript برای State، Context، Ref و Hook","item":"__SITE_URL__/learn/typescript-state-hooks/"}]}]}</script><link rel="canonical" href="__SITE_URL__/learn/typescript-state-hooks/"><link rel="alternate" hreflang="fa" href="__SITE_URL__/learn/typescript-state-hooks/"><link rel="alternate" hreflang="en" href="__SITE_URL__/en/learn/typescript-state-hooks/"><link rel="alternate" hreflang="x-default" href="__SITE_URL__/learn/typescript-state-hooks/"></head><body class="chapter-page fm-docs-page"><a class="skip-link" href="#main-content">رفتن به محتوای اصلی</a><div class="reading-progress"><span id="reading-progress-bar"></span></div><div class="app-shell"><aside aria-label="فهرست مسیر" class="sidebar fm-sidebar" id="sidebar"><div class="sidebar-head"><a class="fm-sidebar-brand" href="/"><img alt="" height="44" src="/icons/front-mastery.svg" width="44"/><span><strong>Front Mastery</strong><small>TypeScript</small></span></a><button aria-label="بستن فهرست" class="sidebar-close" id="sidebar-close" type="button">×</button></div><div class="progress-card"><div class="progress-row"><strong id="overall-progress-text">۰٪ تکمیل</strong><span id="overall-progress-count">۰ از 110 فصل</span></div><div class="progress-track"><span id="overall-progress-bar"></span></div><a class="reset-progress" href="/tracks/typescript/">نمایش نقشه این مسیر</a></div><nav class="sidebar-nav"><div class="sidebar-track-grid"><a class="sidebar-track-link" href="/tracks/roadmap/"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M4 6h10a4 4 0 0 1 4 4v8m0 0-3-3m3 3 3-3M4 6l3-3M4 6l3 3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg><span>نقشه راه</span><b>2</b></a><a class="sidebar-track-link" href="/tracks/html/"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M5 3h14l-1.3 15.2L12 21l-5.7-2.8L5 3Zm4 5 .3 3h5.4l-.4 4-2.3.7-2.3-.7-.2-1.7H6.7l.4 3.8L12 19l4.8-1.9.8-9.1H9Z" fill="currentColor"></path></svg><span>HTML</span><b>6</b></a><a class="sidebar-track-link" href="/tracks/css/"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M5 3h14l-1.3 15.2L12 21l-5.7-2.8L5 3Zm3.2 5 .2 2.2h6.4l-.2 2.2H8.6l.3 3.5 3.1.9 3.1-.9.2-2h2.3l-.4 3.8L12 19l-4.8-1.3L6.4 8h1.8Z" fill="currentColor"></path></svg><span>CSS</span><b>7</b></a><a class="sidebar-track-link" href="/tracks/tailwind/"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M3 11c2-4 4-5 7-5 4 0 4 3 6 3 2 0 3-1 5-3-2 4-4 5-7 5-4 0-4-3-6-3-2 0-3 1-5 3Zm0 6c2-4 4-5 7-5 4 0 4 3 6 3 2 0 3-1 5-3-2 4-4 5-7 5-4 0-4-3-6-3-2 0-3 1-5 3Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg><span>Tailwind</span><b>6</b></a><a class="sidebar-track-link" href="/tracks/javascript/"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M5 4h14v16H5V4Zm6 11c0 2-1 3-3 3-1 0-2-.3-3-1l1-2c.6.4 1 .7 1.7.7.8 0 1.1-.4 1.1-1.2V8H11v7Zm2.2 1.8 1.2-1.5c.8.7 1.5 1 2.2 1 .7 0 1-.3 1-.7 0-.5-.4-.6-1.4-1l-.8-.3c-1.3-.5-2-1.3-2-2.6 0-1.6 1.4-2.8 3.4-2.8 1.1 0 2.2.4 3 1.2l-1.1 1.4c-.6-.5-1.2-.8-1.9-.8-.6 0-1 .3-1 .7 0 .5.5.7 1.5 1l.7.3c1.5.6 2 1.4 2 2.7 0 1.6-1.3 2.9-3.6 2.9-1.2 0-2.5-.5-3.4-1.5Z" fill="currentColor"></path></svg><span>JavaScript</span><b>9</b></a><a class="sidebar-track-link active" href="/tracks/typescript/"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M4 5h16v14H4V5Zm3 3v2h2v7h2v-7h2V8H7Zm7 7.7c.8.8 1.8 1.3 3 1.3 1.8 0 3-1 3-2.5 0-1.2-.7-1.9-2.1-2.5l-.7-.3c-.8-.3-1.1-.5-1.1-.9 0-.3.3-.6.9-.6.6 0 1.1.2 1.6.7l1-1.3A3.8 3.8 0 0 0 17 8.6c-1.7 0-2.9 1-2.9 2.4 0 1.3.9 2.1 2.2 2.6l.7.3c.8.3 1 .5 1 .9 0 .4-.4.7-1 .7-.8 0-1.5-.4-2.1-1l-.9 1.2Z" fill="currentColor"></path></svg><span>TypeScript</span><b>5</b></a><a class="sidebar-track-link" href="/tracks/react/"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M12 9.8a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4Zm0-5.3c4.5 0 8.2 1.4 8.2 3.2S16.5 11 12 11 3.8 9.6 3.8 7.7 7.5 4.5 12 4.5Zm0 8.5c4.5 0 8.2 1.4 8.2 3.2s-3.7 3.2-8.2 3.2-8.2-1.4-8.2-3.2S7.5 13 12 13Zm-4.8-7c2.2-3.9 5.3-6.3 6.9-5.4 1.6.9 1.1 4.8-1.1 8.7s-5.3 6.3-6.9 5.4C4.5 13.8 5 9.9 7.2 6Zm9.6 0c2.2 3.9 2.7 7.8 1.1 8.7-1.6.9-4.7-1.5-6.9-5.4S8.3 1.5 9.9.6c1.6-.9 4.7 1.5 6.9 5.4Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg><span>React</span><b>16</b></a><a class="sidebar-track-link" href="/tracks/nextjs/"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M4 4h16v16H4V4Zm4 13V8l7 9V8h2v9h-2l-5-6.4V17H8Z" fill="currentColor"></path></svg><span>Next.js</span><b>13</b></a><a class="sidebar-track-link" href="/tracks/engineering/"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M12 3 3 8l9 5 9-5-9-5Zm-9 9 9 5 9-5m-18 4 9 5 9-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg><span>Engineering</span><b>22</b></a><a class="sidebar-track-link" href="/tracks/seo/"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm10 17-5-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg><span>SEO</span><b>3</b></a><a class="sidebar-track-link" href="/tracks/pwa/"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M4 5h16v12H8l-4 4V5Zm4 4h2l1 4 1-4h2l1 4 1-4h2" fill="currentColor"></path></svg><span>PWA</span><b>3</b></a><a class="sidebar-track-link" href="/tracks/career/"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M9 6V4h6v2m-11 3h16v10H4V9Zm0 4h16M10 13h4" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg><span>Career</span><b>5</b></a><a class="sidebar-track-link" href="/tracks/interview/"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M4 5h16v12H8l-4 4V5Zm4 4h8M8 13h5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg><span>Interview</span><b>10</b></a><a class="sidebar-track-link" href="/tracks/resources/"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M4 4h6a4 4 0 0 1 4 4v12a4 4 0 0 0-4-4H4V4Zm16 0h-6a4 4 0 0 0-4 4v12a4 4 0 0 1 4-4h6V4Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg><span>منابع</span><b>3</b></a></div><div class="nav-group"><div class="nav-group-title">فصل‌های TypeScript</div><a class="nav-link" data-nav-id="typescript-core" href="/learn/typescript-core/"><span class="nav-number">31</span><span>TypeScript پایه و مدل‌سازی Domain</span><i aria-hidden="true" class="nav-dot"></i></a><a class="nav-link" data-nav-id="typescript-components" href="/learn/typescript-components/"><span class="nav-number">32</span><span>TypeScript برای Props، Children و Event</span><i aria-hidden="true" class="nav-dot"></i></a><a class="nav-link active" data-nav-id="typescript-state-hooks" href="/learn/typescript-state-hooks/"><span class="nav-number">33</span><span>TypeScript برای State، Context، Ref و Hook</span><i aria-hidden="true" class="nav-dot"></i></a><a class="nav-link" data-nav-id="typescript-advanced" href="/learn/typescript-advanced/"><span class="nav-number">34</span><span>TypeScript پیشرفته: Generic، Polymorphic و API</span><i aria-hidden="true" class="nav-dot"></i></a><a class="nav-link" data-nav-id="typescript-production" href="/learn/typescript-production/"><span class="nav-number">35</span><span>TypeScript 7 در Production؛ از مدل Domain تا Type Tests</span><i aria-hidden="true" class="nav-dot"></i></a></div></nav></aside><div class="workspace"><header class="topbar fm-topbar"><button aria-controls="sidebar" aria-label="بازکردن فهرست" class="menu-button" id="menu-button" type="button"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></button><a aria-label="خانه Front Mastery" class="fm-brand" href="/"><img alt="" height="42" src="/icons/front-mastery.svg" width="42"/><span><strong>Front Mastery</strong><small>مرجع مهندسی Frontend</small></span></a><nav aria-label="ناوبری اصلی" class="fm-main-nav"><a href="/#tracks">مسیرها</a><a href="/tracks/interview/">مصاحبه</a><a href="/tracks/career/">بازار کار</a></nav><div class="top-actions"><span class="network-chip" data-online="true" id="network-status">آنلاین</span><button aria-label="نصب برنامه" class="icon-button install-button" hidden="" id="install-app" type="button"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M8 5v14l11-7L8 5Z" fill="currentColor"></path></svg></button><button aria-label="جست‌وجوی درس‌ها" class="icon-button" id="global-search-toggle" type="button"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm10 17-5-5" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></button><button aria-label="تغییر تم" class="icon-button" id="theme-toggle" type="button"><span class="button-symbol">◐</span></button><button aria-controls="settings-dialog" aria-expanded="false" aria-haspopup="dialog" aria-label="تنظیمات مطالعه" class="icon-button" id="settings-toggle" type="button"><svg aria-hidden="true" class="icon" fill="none" viewbox="0 0 24 24"><path d="M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm8 3 2-1-2-3-2 .4-1.4-1.4.4-2-3-2-1 2h-2l-1-2-3 2 .4 2-1.4 1.4-2-.4-2 3 2 1v2l-2 1 2 3 2-.4 1.4 1.4-.4 2 3 2 1-2h2l1 2 3-2-.4-2 1.4-1.4 2 .4 2-3-2-1v-2Z" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></button><a aria-label="GitHub سازنده" class="icon-button github-link" href="https://github.com/emiroow" rel="author noopener" target="_blank"><svg aria-hidden="true" class="icon" viewbox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.2-1.5-1.2-1.5-1-.7.1-.7.1-.7 1.1.1 1.7 1.2 1.7 1.2 1 .1 1.7-.7 2.1-1.2-2.3-.3-4.7-1.1-4.7-5A3.9 3.9 0 0 1 7.5 7c-.1-.3-.4-1.6.1-3.2 0 0 1.1-.3 3.3 1.2a11.6 11.6 0 0 1 6 0c2.2-1.5 3.3-1.2 3.3-1.2.5 1.6.2 2.9.1 3.2a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.7 5 .4.3.7 1 .7 2v3c0 .3.2.6.7.5A10 10 0 0 0 12 2Z" fill="currentColor"></path></svg></a></div></header><main class="content fm-chapter-content" id="main-content"><nav class="chapter-breadcrumb"><a href="/">Front Mastery</a><span>/</span><a href="/tracks/typescript/">TypeScript</a><span>/</span><span>فصل 33</span></nav><header class="chapter-intro fm-chapter-intro"><span>TypeScript • فصل 33 از 110</span><h1>TypeScript برای State، Context، Ref و Hook</h1><p>برای object خالی {} یا array خالی، type را صریح بده؛ وگرنه inference ممکن است بیش‌ازحد محدود یا مبهم باشد.</p><div class="chapter-intro-tags"><span>useState</span><span>useReducer</span><span>Context</span><span>Ref</span><span>Custom Hook</span><span>Generics</span></div></header><section class="course-section" data-search-meta="TypeScript برای State، Context، Ref و Hook React Types همه سطوح useState useReducer Context Ref Custom Hook Generics" data-section-id="typescript-state-hooks" id="typescript-state-hooks">
+<header class="section-header">
+<div class="section-number">33</div>
+<div class="section-title-wrap">
+<div class="section-eyebrow">React Types • همه سطوح</div>
+<h2>TypeScript برای State، Context، Ref و Hook</h2>
+<div class="section-tags"><span>useState</span><span>useReducer</span><span>Context</span><span>Ref</span><span>Custom Hook</span><span>Generics</span></div>
+<a class="chapter-permalink" href="__SITE_URL__/learn/typescript-state-hooks/" rel="bookmark">پیوند ثابت این فصل</a></div>
+<label class="section-complete-label">
+<input data-progress-key="section-typescript-state-hooks" data-section-check="typescript-state-hooks" type="checkbox"/>
+<span>مطالعه شد</span>
+</label>
+</header>
+<div class="section-body">
+<h3>useState: inference یا generic؟</h3>
+<div class="codebox" data-lang="tsx">
+<div class="codebar">
+<div class="code-meta"><span class="lang">TSX</span></div>
+<button aria-label="کپی کد" class="copy-code" type="button">کپی</button>
+</div>
+<pre dir="ltr" lang="en"><code>const [count, setCount] = useState(0); // number inference
+const [name, setName] = useState(""); // string inference
+
+const [user, setUser] = useState&lt;User | null&gt;(null);
+const [status, setStatus] = useState&lt;"idle" | "loading"&gt;("idle");
+
+const [settings] = useState&lt;Settings&gt;(() =&gt; loadSettings());</code></pre>
+</div>
+<p>
+برای object خالی <code>{}</code> یا array خالی، type را صریح بده؛ وگرنه inference ممکن است بیش‌ازحد
+محدود یا مبهم باشد.
+</p>
+<div class="codebox" data-lang="tsx">
+<div class="codebar">
+<div class="code-meta"><span class="lang">TSX</span></div>
+<button aria-label="کپی کد" class="copy-code" type="button">کپی</button>
+</div>
+<pre dir="ltr" lang="en"><code>const [users, setUsers] = useState&lt;User[]&gt;([]);
+const [errors, setErrors] = useState&lt;Record&lt;string, string&gt;&gt;({});</code></pre>
+</div>
+<h3>Reducer Exhaustive</h3>
+<div class="codebox" data-lang="tsx">
+<div class="codebar">
+<div class="code-meta"><span class="lang">TSX</span></div>
+<button aria-label="کپی کد" class="copy-code" type="button">کپی</button>
+</div>
+<pre dir="ltr" lang="en"><code>type State = { value: number; step: number };
+
+type Action =
+  | { type: "increment" }
+  | { type: "decrement" }
+  | { type: "step/changed"; step: number };
+
+function reducer(state: State, action: Action): State {
+  switch (action.type) {
+    case "increment":
+      return { ...state, value: state.value + state.step };
+    case "decrement":
+      return { ...state, value: state.value - state.step };
+    case "step/changed":
+      return { ...state, step: action.step };
+    default: {
+      const exhaustive: never = action;
+      return exhaustive;
+    }
+  }
+}</code></pre>
+</div>
+<h3>Context بدون default جعلی</h3>
+<div class="codebox" data-lang="tsx">
+<div class="codebar">
+<div class="code-meta"><span class="lang">TSX</span></div>
+<button aria-label="کپی کد" class="copy-code" type="button">کپی</button>
+</div>
+<pre dir="ltr" lang="en"><code>function createRequiredContext&lt;T&gt;(name: string) {
+  const Context = createContext&lt;T | undefined&gt;(undefined);
+
+  function useRequiredContext(): T {
+    const value = useContext(Context);
+    if (value === undefined) {
+      throw new Error(`${name} provider is missing`);
+    }
+    return value;
+  }
+
+  return [Context, useRequiredContext] as const;
+}
+
+type AuthContextValue = {
+  user: User | null;
+  signOut: () =&gt; Promise&lt;void&gt;;
+};
+
+const [AuthContext, useAuth] =
+  createRequiredContext&lt;AuthContextValue&gt;("AuthContext");</code></pre>
+</div>
+<h3>React 19 Ref Prop</h3>
+<div class="codebox" data-lang="tsx">
+<div class="codebar">
+<div class="code-meta"><span class="lang">TSX</span></div>
+<button aria-label="کپی کد" class="copy-code" type="button">کپی</button>
+</div>
+<pre dir="ltr" lang="en"><code>type TextFieldProps = React.ComponentPropsWithoutRef&lt;"input"&gt; &amp; {
+  label: string;
+  ref?: React.Ref&lt;HTMLInputElement&gt;;
+};
+
+function TextField({ label, ref, ...props }: TextFieldProps) {
+  return (
+    &lt;label&gt;
+      {label}
+      &lt;input {...props} ref={ref} /&gt;
+    &lt;/label&gt;
+  );
+}</code></pre>
+</div>
+<h3>Legacy forwardRef برای سازگاری React قدیمی‌تر</h3>
+<div class="codebox" data-lang="tsx">
+<div class="codebar">
+<div class="code-meta"><span class="lang">TSX</span></div>
+<button aria-label="کپی کد" class="copy-code" type="button">کپی</button>
+</div>
+<pre dir="ltr" lang="en"><code>type TextFieldProps = React.ComponentPropsWithoutRef&lt;"input"&gt; &amp; {
+  label: string;
+};
+
+const TextField = forwardRef&lt;HTMLInputElement, TextFieldProps&gt;(
+  function TextField({ label, ...props }, ref) {
+    return (
+      &lt;label&gt;
+        {label}
+        &lt;input {...props} ref={ref} /&gt;
+      &lt;/label&gt;
+    );
+  },
+);</code></pre>
+</div>
+<h3>Imperative Handle Type</h3>
+<div class="codebox" data-lang="tsx">
+<div class="codebar">
+<div class="code-meta"><span class="lang">TSX</span></div>
+<button aria-label="کپی کد" class="copy-code" type="button">کپی</button>
+</div>
+<pre dir="ltr" lang="en"><code>export type SearchInputHandle = {
+  focus: () =&gt; void;
+  clear: () =&gt; void;
+};
+
+type Props = {
+  ref?: React.Ref&lt;SearchInputHandle&gt;;
+};
+
+function SearchInput({ ref }: Props) {
+  const inputRef = useRef&lt;HTMLInputElement&gt;(null);
+
+  useImperativeHandle(ref, () =&gt; ({
+    focus: () =&gt; inputRef.current?.focus(),
+    clear: () =&gt; {
+      if (inputRef.current) inputRef.current.value = "";
+    },
+  }), []);
+
+  return &lt;input ref={inputRef} /&gt;;
+}</code></pre>
+</div>
+<h3>Custom Hook با Tuple یا Object</h3>
+<div class="codebox" data-lang="tsx">
+<div class="codebar">
+<div class="code-meta"><span class="lang">TSX</span></div>
+<button aria-label="کپی کد" class="copy-code" type="button">کپی</button>
+</div>
+<pre dir="ltr" lang="en"><code>function useBoolean(initial = false) {
+  const [value, setValue] = useState(initial);
+
+  const actions = useMemo(() =&gt; ({
+    on: () =&gt; setValue(true),
+    off: () =&gt; setValue(false),
+    toggle: () =&gt; setValue(current =&gt; !current),
+  }), []);
+
+  return [value, actions] as const;
+}
+
+const [open, { toggle }] = useBoolean();</code></pre>
+</div>
+<p>
+<code>as const</code> tuple را حفظ می‌کند. Object برای APIهای بزرگ‌تر و توسعه‌پذیرتر خواناتر است؛ tuple برای
+دو یا سه خروجی شناخته‌شده مناسب است.
+</p>
+<h3>Generic Async Hook Result</h3>
+<div class="codebox" data-lang="tsx">
+<div class="codebar">
+<div class="code-meta"><span class="lang">TSX</span></div>
+<button aria-label="کپی کد" class="copy-code" type="button">کپی</button>
+</div>
+<pre dir="ltr" lang="en"><code>type AsyncState&lt;T, E = Error&gt; =
+  | { status: "idle" }
+  | { status: "pending" }
+  | { status: "success"; data: T }
+  | { status: "error"; error: E };
+
+function useAsync&lt;T&gt;(
+  operation: (signal: AbortSignal) =&gt; Promise&lt;T&gt;,
+  deps: React.DependencyList,
+): AsyncState&lt;T&gt; {
+  const [state, setState] = useState&lt;AsyncState&lt;T&gt;&gt;({ status: "idle" });
+
+  useEffect(() =&gt; {
+    const controller = new AbortController();
+    setState({ status: "pending" });
+
+    operation(controller.signal).then(
+      data =&gt; setState({ status: "success", data }),
+      error =&gt; {
+        if (!controller.signal.aborted) {
+          setState({
+            status: "error",
+            error: error instanceof Error ? error : new Error(String(error)),
+          });
+        }
+      },
+    );
+
+    return () =&gt; controller.abort();
+    // API library-level باید dependency contract را دقیق‌تر طراحی کند.
+  }, deps);
+
+  return state;
+}</code></pre>
+</div>
+<aside class="callout warning">
+<div class="callout-title"><span>⚠️</span>DependencyList در Hook عمومی</div>
+<div class="callout-body">
+<p>پذیرفتن deps خام می‌تواند lint و API را پیچیده کند. اغلب بهتر است Hook ورودی‌های domain مشخص بگیرد
+یا operation را stable کند. مثال بالا برای نشان‌دادن typing است، نه نسخه نهایی همه پروژه‌ها.</p>
+</div>
+</aside>
+</div>
+</section><nav aria-label="حرکت بین فصل‌ها" class="fm-prev-next"><a href="/learn/typescript-components/"><span>فصل قبل</span><strong>← TypeScript برای Props، Children و Event</strong></a><a href="/learn/typescript-advanced/"><span>فصل بعد</span><strong>TypeScript پیشرفته: Generic، Polymorphic و API →</strong></a></nav><div class="fm-lesson-credit">این فصل بخشی از Front Mastery است؛ توسعه و نگهداری توسط <a href="https://github.com/emiroow" rel="author noopener" target="_blank">@emiroow</a>.</div></main><footer class="fm-footer"><div><img alt="" height="34" src="/icons/front-mastery.svg" width="34"/><span><strong>Front Mastery</strong><small>یادگیری عمیق، تمرین سخت و تصمیم‌های قابل دفاع.</small></span></div><nav aria-label="پیوندهای پایانی"><a href="/about/">درباره پروژه</a><a href="/tracks/resources/">منابع</a><a href="/sitemap.xml">Sitemap</a></nav><p class="creator-credit">طراحی و توسعه آموزشی توسط <a href="https://github.com/emiroow" rel="author noopener" target="_blank">@emiroow</a></p></footer></div></div><div aria-hidden="true" class="sidebar-overlay" id="sidebar-overlay"></div><dialog aria-labelledby="settings-title" class="settings-dialog" id="settings-dialog">
+<div class="settings-head"><div><strong id="settings-title">تنظیمات مطالعه</strong><span>ظاهر، فونت، تراکم، عرض مطالعه و کدها</span></div><button aria-label="بستن تنظیمات" class="settings-close" id="settings-close" type="button">×</button></div>
+<div class="settings-body" tabindex="-1">
+<section class="settings-group"><h3>تم نمایش</h3><p>حالت سیستم با تنظیمات دستگاه هماهنگ می‌شود.</p><div aria-label="انتخاب تم" class="segmented-control" role="group"><button data-theme-choice="auto" type="button">سیستم</button><button data-theme-choice="light" type="button">روشن</button><button data-theme-choice="dark" type="button">تیره</button></div></section>
+<section class="settings-group"><h3>پالت رنگ</h3><p>پالت در تم روشن و تیره هماهنگ می‌شود.</p><div aria-label="انتخاب پالت" class="settings-grid-choices" role="group"><button aria-pressed="false" class="palette-choice" data-palette-choice="violet" type="button">بنفش</button><button aria-pressed="false" class="palette-choice" data-palette-choice="ocean" type="button">اقیانوسی</button><button aria-pressed="false" class="palette-choice" data-palette-choice="emerald" type="button">زمردی</button><button aria-pressed="false" class="palette-choice" data-palette-choice="sunset" type="button">غروب</button><button aria-pressed="false" class="palette-choice" data-palette-choice="rose" type="button">رز</button><button aria-pressed="false" class="palette-choice" data-palette-choice="graphite" type="button">گرافیت</button></div></section>
+<section class="settings-group"><h3>سبک رابط</h3><div aria-label="انتخاب سبک" class="settings-grid-choices" role="group"><button data-style-choice="glass" type="button">شیشه‌ای</button><button data-style-choice="paper" type="button">کاغذی</button><button data-style-choice="minimal" type="button">مینیمال</button></div></section>
+<section class="settings-group"><h3>فونت فارسی</h3><p>در صورت نصب و مجوز، ایران‌یکان یا ایران‌سنس استفاده می‌شود؛ Vazirmatn fallback وب است.</p><div aria-label="انتخاب فونت" class="settings-grid-choices" role="group"><button data-font-choice="iran" type="button">ایران‌یکان/ایران‌سنس</button><button data-font-choice="vazir" type="button">وزیرمتن</button><button data-font-choice="noto" type="button">Noto Arabic</button><button data-font-choice="system" type="button">سیستمی</button></div><p class="settings-note">فایل فونت تجاری در این مخزن توزیع نشده است.</p></section>
+<section class="settings-group"><h3>تراکم مطالعه</h3><div class="settings-grid-choices" role="group"><button data-density-choice="compact" type="button">فشرده</button><button data-density-choice="comfortable" type="button">راحت</button><button data-density-choice="spacious" type="button">باز</button></div></section>
+<section class="settings-group"><h3>اندازه نوشته</h3><div class="font-control"><button aria-label="کوچک‌تر کردن نوشته" id="font-decrease" type="button">−</button><output aria-live="polite" class="font-value" id="font-value">۱۰۰٪</output><button aria-label="بزرگ‌تر کردن نوشته" id="font-increase" type="button">+</button></div></section>
+<section class="settings-group"><h3>عرض مطالعه</h3><div class="segmented-control" role="group"><button data-width-choice="compact" type="button">متمرکز</button><button data-width-choice="normal" type="button">استاندارد</button><button data-width-choice="wide" type="button">عریض</button></div></section>
+<section class="settings-group"><h3>حالت تمرکز</h3><label class="setting-switch"><input id="focus-mode-toggle" type="checkbox"/> کاهش عناصر حواس‌پرت‌کن</label></section>
+<section class="settings-group"><h3>نمایش کد</h3><label class="setting-switch"><input id="code-wrap-toggle" type="checkbox"/> شکستن خطوط بلند کد</label></section>
+<div class="settings-actions"><button class="small-button ghost" id="settings-reset" type="button">بازنشانی</button><button class="primary-button" id="settings-done" type="button">تأیید</button></div>
+</div></dialog><dialog aria-labelledby="global-search-title" class="search-dialog" id="global-search-dialog"><div class="search-dialog-head"><div><strong id="global-search-title">جست‌وجو در Front Mastery</strong><span>عنوان، مسیر و کلیدواژه درس را جست‌وجو کنید.</span></div><button aria-label="بستن" id="global-search-close" type="button">×</button></div><div class="search-dialog-body"><label class="search-field"><span class="sr-only">عبارت جست‌وجو</span><input autocomplete="off" id="global-search-input" placeholder="مثلاً: Server Component، Grid، Closure…" type="search"/></label><div aria-live="polite" class="search-results" id="global-search-results"></div></div></dialog><script id="fm-catalog-data" type="application/json">[{"slug": "start", "title": "نقشه راه و روش استفاده", "track": "roadmap", "url": "/learn/start/"}, {"slug": "mastery-roadmap", "title": "مسیر منعطف تسلط؛ جلسات حداقل سه‌ساعته", "track": "roadmap", "url": "/learn/mastery-roadmap/"}, {"slug": "html-document-semantics", "title": "HTML عمیق؛ Document، Semantic و Content Model", "track": "html", "url": "/learn/html-document-semantics/"}, {"slug": "html-forms-validation", "title": "فرم‌های HTML؛ Validation، UX و سناریوهای Production", "track": "html", "url": "/learn/html-forms-validation/"}, {"slug": "html-media-responsive", "title": "HTML Media؛ تصویر Responsive، Video و Performance", "track": "html", "url": "/learn/html-media-responsive/"}, {"slug": "html-accessibility-aria", "title": "HTML و Accessibility؛ ARIA، Keyboard و Focus", "track": "html", "url": "/learn/html-accessibility-aria/"}, {"slug": "html-seo-performance", "title": "HTML برای SEO و Performance؛ Head، لینک و Resource Hint", "track": "html", "url": "/learn/html-seo-performance/"}, {"slug": "html-production-lab", "title": "پروژه نهایی HTML؛ صفحه آموزشی قابل انتشار", "track": "html", "url": "/learn/html-production-lab/"}, {"slug": "css-cascade-specificity", "title": "CSS عمیق؛ Cascade، Specificity و Custom Properties", "track": "css", "url": "/learn/css-cascade-specificity/"}, {"slug": "css-box-layout", "title": "CSS Box Model، Sizing، Position و Overflow", "track": "css", "url": "/learn/css-box-layout/"}, {"slug": "css-flex-grid", "title": "Flexbox و CSS Grid؛ Layout از پایه تا Dashboard", "track": "css", "url": "/learn/css-flex-grid/"}, {"slug": "css-responsive-modern", "title": "Responsive CSS مدرن؛ Container Query، Fluid UI و Mobile UX", "track": "css", "url": "/learn/css-responsive-modern/"}, {"slug": "css-architecture-tokens", "title": "معماری CSS، Design Token و مقیاس سازمانی", "track": "css", "url": "/learn/css-architecture-tokens/"}, {"slug": "css-motion-accessibility", "title": "CSS Motion و Animation؛ UX، Accessibility و Performance", "track": "css", "url": "/learn/css-motion-accessibility/"}, {"slug": "css-debug-performance", "title": "Debugging و Performance در CSS؛ Playbook حرفه‌ای", "track": "css", "url": "/learn/css-debug-performance/"}, {"slug": "tailwind-v4-foundations", "title": "Tailwind CSS 4؛ نصب، Utility-first و Theme Variables", "track": "tailwind", "url": "/learn/tailwind-v4-foundations/"}, {"slug": "tailwind-responsive-states", "title": "Tailwind Responsive، Container Query و State Variantها", "track": "tailwind", "url": "/learn/tailwind-responsive-states/"}, {"slug": "tailwind-theme-design-system", "title": "Tailwind Theme و Design System؛ Token تا Primitive", "track": "tailwind", "url": "/learn/tailwind-theme-design-system/"}, {"slug": "tailwind-component-variants", "title": "Component Pattern در Tailwind؛ cn، CVA و Variant API", "track": "tailwind", "url": "/learn/tailwind-component-variants/"}, {"slug": "tailwind-nextjs-integration", "title": "Tailwind CSS در Next.js؛ RSC، Font، Theme و RTL", "track": "tailwind", "url": "/learn/tailwind-nextjs-integration/"}, {"slug": "tailwind-production-debug", "title": "Tailwind Production؛ Build، Debug و Performance", "track": "tailwind", "url": "/learn/tailwind-production-debug/"}, {"slug": "web-platform-foundation", "title": "Web Platform برای React؛ Browser، HTTP، DOM و Storage", "track": "javascript", "url": "/learn/web-platform-foundation/"}, {"slug": "javascript-language-core", "title": "JavaScript Core؛ Scope، Type، Coercion و Function", "track": "javascript", "url": "/learn/javascript-language-core/"}, {"slug": "javascript-objects-prototypes", "title": "Object Model در JavaScript؛ Prototype، Class و Collection", "track": "javascript", "url": "/learn/javascript-objects-prototypes/"}, {"slug": "javascript-async-concurrency", "title": "JavaScript Async؛ Event Loop، Promise و Concurrency", "track": "javascript", "url": "/learn/javascript-async-concurrency/"}, {"slug": "javascript-dom-web-apis", "title": "DOM و Web API؛ Event، Observer، Storage و Performance", "track": "javascript", "url": "/learn/javascript-dom-web-apis/"}, {"slug": "javascript-modules-performance-security", "title": "JavaScript Modules، Tooling، Performance و Security", "track": "javascript", "url": "/learn/javascript-modules-performance-security/"}, {"slug": "javascript-deep-dive", "title": "JavaScript عمیق برای React و Frontend", "track": "javascript", "url": "/learn/javascript-deep-dive/"}, {"slug": "js-foundation", "title": "JavaScript لازم برای React", "track": "javascript", "url": "/learn/js-foundation/"}, {"slug": "javascript-runtime-boundaries", "title": "JavaScript Runtime Boundaries؛ Browser، Node، Edge و Streaming", "track": "javascript", "url": "/learn/javascript-runtime-boundaries/"}, {"slug": "typescript-core", "title": "TypeScript پایه و مدل‌سازی Domain", "track": "typescript", "url": "/learn/typescript-core/"}, {"slug": "typescript-components", "title": "TypeScript برای Props، Children و Event", "track": "typescript", "url": "/learn/typescript-components/"}, {"slug": "typescript-state-hooks", "title": "TypeScript برای State، Context، Ref و Hook", "track": "typescript", "url": "/learn/typescript-state-hooks/"}, {"slug": "typescript-advanced", "title": "TypeScript پیشرفته: Generic، Polymorphic و API", "track": "typescript", "url": "/learn/typescript-advanced/"}, {"slug": "typescript-production", "title": "TypeScript 7 در Production؛ از مدل Domain تا Type Tests", "track": "typescript", "url": "/learn/typescript-production/"}, {"slug": "react-mental-model", "title": "React دقیقاً چگونه کار می‌کند؟", "track": "react", "url": "/learn/react-mental-model/"}, {"slug": "jsx-components", "title": "JSX، Component، Props و Composition", "track": "react", "url": "/learn/jsx-components/"}, {"slug": "identity-keys", "title": "Reconciliation، Identity و Key", "track": "react", "url": "/learn/identity-keys/"}, {"slug": "state-core", "title": "State، Snapshot، Batching و Reducer", "track": "react", "url": "/learn/state-core/"}, {"slug": "events-forms", "title": "Eventها و Formهای پایه", "track": "react", "url": "/learn/events-forms/"}, {"slug": "state-ownership", "title": "مالکیت State، Context و انتخاب محل داده", "track": "react", "url": "/learn/state-ownership/"}, {"slug": "hooks-reference", "title": "مرجع کامل Hookها و Custom Hook", "track": "react", "url": "/learn/hooks-reference/"}, {"slug": "hooks-deep-dive", "title": "تمام Hookهای React؛ عمیق، مقایسه‌ای و سناریومحور", "track": "react", "url": "/learn/hooks-deep-dive/"}, {"slug": "effects", "title": "Effectها از صفر تا Race Condition", "track": "react", "url": "/learn/effects/"}, {"slug": "refs-dom", "title": "Ref، DOM، Portal و APIهای Imperative", "track": "react", "url": "/learn/refs-dom/"}, {"slug": "concurrent-ui", "title": "Concurrent Rendering، Transition و Deferred Value", "track": "react", "url": "/learn/concurrent-ui/"}, {"slug": "suspense-errors", "title": "Suspense، Lazy Loading و Error Boundary", "track": "react", "url": "/learn/suspense-errors/"}, {"slug": "react-modern", "title": "React 19 و 19.2؛ قابلیت‌های مدرن", "track": "react", "url": "/learn/react-modern/"}, {"slug": "component-patterns", "title": "Patternهای Component و API Design", "track": "react", "url": "/learn/component-patterns/"}, {"slug": "legacy-react", "title": "Class Component و APIهای Legacy", "track": "react", "url": "/learn/legacy-react/"}, {"slug": "routing", "title": "Routing مدرن با React Router", "track": "react", "url": "/learn/routing/"}, {"slug": "nextjs-foundations", "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری", "track": "nextjs", "url": "/learn/nextjs-foundations/"}, {"slug": "nextjs-project-structure", "title": "ساختار فایل و Component در Next.js؛ از MVP تا Enterprise", "track": "nextjs", "url": "/learn/nextjs-project-structure/"}, {"slug": "nextjs-routing-layouts", "title": "Routing، Layout، Loading، Error و Route Handler در Next.js", "track": "nextjs", "url": "/learn/nextjs-routing-layouts/"}, {"slug": "nextjs-rsc-boundaries", "title": "Server و Client Components؛ مرز درست، Serialization و Hydration", "track": "nextjs", "url": "/learn/nextjs-rsc-boundaries/"}, {"slug": "nextjs-data-cache", "title": "Data Fetching، Streaming، Cache Components و Revalidation", "track": "nextjs", "url": "/learn/nextjs-data-cache/"}, {"slug": "nextjs-mutations", "title": "Server Functions، Form Actions، Route Handlers و Idempotency", "track": "nextjs", "url": "/learn/nextjs-mutations/"}, {"slug": "nextjs-auth-security", "title": "Authentication، Authorization، Proxy و امنیت Next.js", "track": "nextjs", "url": "/learn/nextjs-auth-security/"}, {"slug": "nextjs-typescript", "title": "TypeScript در Next.js؛ Route Types، Schema و Server Actions", "track": "nextjs", "url": "/learn/nextjs-typescript/"}, {"slug": "nextjs-ui-performance", "title": "Image، Font، Script، RTL و Performance در Next.js", "track": "nextjs", "url": "/learn/nextjs-ui-performance/"}, {"slug": "nextjs-testing-observability", "title": "Testing و Observability در Next.js Production", "track": "nextjs", "url": "/learn/nextjs-testing-observability/"}, {"slug": "nextjs-i18n-rtl", "title": "i18n و RTL در Next.js؛ Route، Metadata و Cache", "track": "nextjs", "url": "/learn/nextjs-i18n-rtl/"}, {"slug": "nextjs-deploy-self-hosting", "title": "استقرار Next.js؛ Vercel، Self-hosting و Release امن", "track": "nextjs", "url": "/learn/nextjs-deploy-self-hosting/"}, {"slug": "nextjs-production-lab", "title": "پروژه نهایی Next.js، SEO و PWA؛ از ساخت تا Vercel", "track": "nextjs", "url": "/learn/nextjs-production-lab/"}, {"slug": "setup-tooling", "title": "راه‌اندازی، Toolchain و ساختار پروژه", "track": "engineering", "url": "/learn/setup-tooling/"}, {"slug": "project-blueprints", "title": "فایل‌بندی و Component‌بندی در انواع پروژه React", "track": "engineering", "url": "/learn/project-blueprints/"}, {"slug": "api-http-contracts", "title": "HTTP، API Contract، Auth و Error Handling اصولی", "track": "engineering", "url": "/learn/api-http-contracts/"}, {"slug": "server-state", "title": "Data Fetching و Server State در Production", "track": "engineering", "url": "/learn/server-state/"}, {"slug": "state-tools", "title": "Context، Zustand، Redux Toolkit و State Machine", "track": "engineering", "url": "/learn/state-tools/"}, {"slug": "forms-validation", "title": "Form، Validation و UX پروداکشن", "track": "engineering", "url": "/learn/forms-validation/"}, {"slug": "architecture", "title": "معماری React برای پروژه واقعی", "track": "engineering", "url": "/learn/architecture/"}, {"slug": "package-ecosystem", "title": "پکیج‌های مهم React و راهنمای انتخاب اصولی", "track": "engineering", "url": "/learn/package-ecosystem/"}, {"slug": "monorepo-delivery", "title": "Monorepo، Package Boundary و Delivery چنداپ", "track": "engineering", "url": "/learn/monorepo-delivery/"}, {"slug": "performance", "title": "Performance و بهینه‌سازی اصولی", "track": "engineering", "url": "/learn/performance/"}, {"slug": "testing", "title": "Testing از Unit تا E2E", "track": "engineering", "url": "/learn/testing/"}, {"slug": "accessibility", "title": "Accessibility و UI قابل استفاده برای همه", "track": "engineering", "url": "/learn/accessibility/"}, {"slug": "security", "title": "امنیت React و Browser", "track": "engineering", "url": "/learn/security/"}, {"slug": "rendering-rsc", "title": "CSR، SSR، Streaming، Hydration و RSC", "track": "engineering", "url": "/learn/rendering-rsc/"}, {"slug": "styling-i18n", "title": "Styling، Design System، RTL و i18n", "track": "engineering", "url": "/learn/styling-i18n/"}, {"slug": "responsive-ui", "title": "Responsive UI، Mobile-first و Touch UX", "track": "engineering", "url": "/learn/responsive-ui/"}, {"slug": "realtime-offline", "title": "Realtime، WebSocket و Offline-first", "track": "engineering", "url": "/learn/realtime-offline/"}, {"slug": "websocket-production", "title": "WebSocket در Production؛ اتصال، پروتکل، بازیابی و مقیاس", "track": "engineering", "url": "/learn/websocket-production/"}, {"slug": "debug-deploy", "title": "Debugging، Build و Deployment", "track": "engineering", "url": "/learn/debug-deploy/"}, {"slug": "production-operations", "title": "عملیات Frontend؛ CI/CD، Observability و Release امن", "track": "engineering", "url": "/learn/production-operations/"}, {"slug": "professional-tricks", "title": "ترفندهای حرفه‌ای React و Frontend؛ الگوهای کوچک با اثر بزرگ", "track": "engineering", "url": "/learn/professional-tricks/"}, {"slug": "exercise-lab", "title": "آزمایشگاه ۶۰ تمرین و Capstoneهای Production", "track": "engineering", "url": "/learn/exercise-lab/"}, {"slug": "seo-foundations", "title": "SEO از پایه؛ Crawl، Index، Intent و معماری محتوا", "track": "seo", "url": "/learn/seo-foundations/"}, {"slug": "nextjs-seo", "title": "Metadata API، Sitemap، Robots، Open Graph و JSON-LD در Next.js", "track": "seo", "url": "/learn/nextjs-seo/"}, {"slug": "technical-seo", "title": "Technical SEO؛ Status، JavaScript SEO، Core Web Vitals و Search Console", "track": "seo", "url": "/learn/technical-seo/"}, {"slug": "pwa-foundations", "title": "PWA از پایه؛ Manifest، Installability و Offline UX", "track": "pwa", "url": "/learn/pwa-foundations/"}, {"slug": "pwa-service-worker", "title": "Service Worker عمیق؛ Cache Strategy، Update و Offline Queue", "track": "pwa", "url": "/learn/pwa-service-worker/"}, {"slug": "pwa-nextjs-vercel", "title": "پیاده‌سازی PWA در Next.js و انتشار امن روی Vercel", "track": "pwa", "url": "/learn/pwa-nextjs-vercel/"}, {"slug": "career-market", "title": "بازار کار React؛ مهارت، Portfolio، رزومه و استخدام", "track": "career", "url": "/learn/career-market/"}, {"slug": "linkedin-profile-frontend", "title": "پروفایل LinkedIn برای Frontend Developer", "track": "career", "url": "/learn/linkedin-profile-frontend/"}, {"slug": "linkedin-content-networking", "title": "فعالیت حرفه‌ای در LinkedIn؛ محتوا و شبکه‌سازی", "track": "career", "url": "/learn/linkedin-content-networking/"}, {"slug": "linkedin-job-search-personal-brand", "title": "جست‌وجوی شغل با LinkedIn؛ Application، Referral و پیگیری", "track": "career", "url": "/learn/linkedin-job-search-personal-brand/"}, {"slug": "github-portfolio-open-source", "title": "GitHub حرفه‌ای؛ Portfolio، README و Open Source", "track": "career", "url": "/learn/github-portfolio-open-source/"}, {"slug": "interview-markets", "title": "مصاحبه React در ایران و بازار بین‌المللی", "track": "interview", "url": "/learn/interview-markets/"}, {"slug": "interview-method", "title": "روش پاسخ‌گویی و استراتژی مصاحبه", "track": "interview", "url": "/learn/interview-method/"}, {"slug": "code-challenges", "title": "تمرین‌های کدخوانی و دام‌های مصاحبه", "track": "interview", "url": "/learn/code-challenges/"}, {"slug": "system-design", "title": "سناریوهای System Design فرانت‌اند", "track": "interview", "url": "/learn/system-design/"}, {"slug": "interview-bank", "title": "بانک 480 سؤال و پاسخ مصاحبه", "track": "interview", "url": "/learn/interview-bank/"}, {"slug": "interview-html-css-tailwind", "title": "مصاحبه HTML، CSS و Tailwind؛ ۳۰ سؤال حرفه‌ای", "track": "interview", "url": "/learn/interview-html-css-tailwind/"}, {"slug": "interview-javascript-typescript", "title": "مصاحبه JavaScript و TypeScript؛ ۳۰ سؤال حرفه‌ای", "track": "interview", "url": "/learn/interview-javascript-typescript/"}, {"slug": "interview-react-nextjs", "title": "مصاحبه React و Next.js؛ ۳۰ سؤال حرفه‌ای", "track": "interview", "url": "/learn/interview-react-nextjs/"}, {"slug": "interview-system-behavioral", "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای", "track": "interview", "url": "/learn/interview-system-behavioral/"}, {"slug": "quiz", "title": "آزمون تعاملی 70 سؤالی سنجش آمادگی", "track": "interview", "url": "/learn/quiz/"}, {"slug": "glossary", "title": "واژه‌نامه React و فرانت‌اند", "track": "resources", "url": "/learn/glossary/"}, {"slug": "cheat-sheet", "title": "برگه تقلب نهایی React", "track": "resources", "url": "/learn/cheat-sheet/"}, {"slug": "sources", "title": "منابع رسمی و مسیر ادامه", "track": "resources", "url": "/learn/sources/"}]</script><button aria-label="بازگشت به بالا" class="back-to-top" data-scroll-top="" id="back-to-top" type="button">↑</button><div aria-live="polite" class="toast" id="toast" role="status"></div><script defer="" src="/assets/course.js"></script><script defer="" src="/assets/pwa.js"></script><script defer="" src="/assets/front.js"></script></body></html>

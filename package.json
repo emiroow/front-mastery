@@ -1,0 +1,60 @@
+{
+  "name": "front-mastery",
+  "version": "1.1.0",
+  "private": false,
+  "description": "Bilingual Persian/English production frontend engineering handbook; RTL/LTR, offline exports, SEO, PWA and interview preparation.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "emiroow",
+    "url": "https://github.com/emiroow"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/emiroow/front-mastery.git"
+  },
+  "bugs": {
+    "url": "https://github.com/emiroow/front-mastery/issues"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "sync": "node scripts/sync-content.mjs",
+    "validate": "node scripts/validate.mjs site",
+    "build": "npm run generate:en && npm run export:offline && node scripts/build.mjs",
+    "validate:dist": "node scripts/validate.mjs dist",
+    "preview": "node scripts/serve.mjs",
+    "check": "npm run sync && npm run build && npm run validate && npm run validate:dist",
+    "test": "npm run check",
+    "export:offline": "node scripts/export-offline.mjs",
+    "export:pdf": "npm run export:offline && node scripts/export-pdf.mjs",
+    "generate:en": "node scripts/generate-en.mjs"
+  },
+  "keywords": [
+    "frontend",
+    "persian",
+    "rtl",
+    "html",
+    "css",
+    "tailwindcss",
+    "javascript",
+    "typescript",
+    "react",
+    "nextjs",
+    "seo",
+    "pwa",
+    "interview",
+    "education",
+    "english",
+    "bilingual",
+    "ltr",
+    "offline",
+    "testing",
+    "playwright",
+    "shadcn",
+    "zustand",
+    "tanstack-query"
+  ]
+}

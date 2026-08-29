@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /reference/
+Disallow: /offline.html
+Sitemap: __SITE_URL__/sitemap.xml
+Host: __SITE_URL__

@@ -1,0 +1,37 @@
+name: گزارش باگ
+about: خطای UI، Build، PWA یا محتوا
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: لطفاً اطلاعات بازتولید دقیق ارائه کنید.
+  - type: input
+    id: url
+    attributes:
+      label: URL یا فصل
+  - type: textarea
+    id: actual
+    attributes:
+      label: رفتار فعلی
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: رفتار مورد انتظار
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: مراحل بازتولید
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: مرورگر، سیستم‌عامل و اندازه صفحه
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot، Console یا Log

@@ -1,0 +1,1493 @@
+{
+  "ok": true,
+  "generatedAt": "2026-08-27T10:55:44Z",
+  "browser": "Chromium",
+  "baseUrl": "http://127.0.0.1:4173",
+  "results": [
+    {
+      "name": "/ HTTP 320",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/ no horizontal overflow 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "Front Mastery؛ مرجع جامع مهندسی Frontend فارسی",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/ one h1 320",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/ RTL 320",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/ Front Mastery brand 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "Front Mastery؛ مرجع جامع مهندسی Frontend فارسی",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/html/ HTTP 320",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/html/ no horizontal overflow 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "HTML؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/html/ one h1 320",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/html/ RTL 320",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/html/ Front Mastery brand 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "HTML؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/javascript/ HTTP 320",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/javascript/ no horizontal overflow 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "JavaScript؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/javascript/ one h1 320",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/javascript/ RTL 320",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/javascript/ Front Mastery brand 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "JavaScript؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/nextjs/ HTTP 320",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/nextjs/ no horizontal overflow 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "Next.js؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/nextjs/ one h1 320",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/nextjs/ RTL 320",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/nextjs/ Front Mastery brand 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "Next.js؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/html-document-semantics/ HTTP 320",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/html-document-semantics/ no horizontal overflow 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "HTML عمیق؛ Document، Semantic و Content Model | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/html-document-semantics/ one h1 320",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/html-document-semantics/ RTL 320",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/html-document-semantics/ Front Mastery brand 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "HTML عمیق؛ Document، Semantic و Content Model | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/nextjs-foundations/ HTTP 320",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/nextjs-foundations/ no horizontal overflow 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/nextjs-foundations/ one h1 320",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/nextjs-foundations/ RTL 320",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/nextjs-foundations/ Front Mastery brand 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ HTTP 320",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ no horizontal overflow 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "پروفایل LinkedIn برای Frontend Developer | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ one h1 320",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ RTL 320",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ Front Mastery brand 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "پروفایل LinkedIn برای Frontend Developer | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ HTTP 320",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ no horizontal overflow 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ one h1 320",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ RTL 320",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ Front Mastery brand 320",
+      "ok": true,
+      "details": {
+        "viewport": 320,
+        "doc": 320,
+        "body": 320,
+        "h1": 1,
+        "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/ HTTP 390",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/ no horizontal overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "Front Mastery؛ مرجع جامع مهندسی Frontend فارسی",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/ one h1 390",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/ RTL 390",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/ Front Mastery brand 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "Front Mastery؛ مرجع جامع مهندسی Frontend فارسی",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/html/ HTTP 390",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/html/ no horizontal overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "HTML؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/html/ one h1 390",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/html/ RTL 390",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/html/ Front Mastery brand 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "HTML؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/javascript/ HTTP 390",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/javascript/ no horizontal overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "JavaScript؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/javascript/ one h1 390",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/javascript/ RTL 390",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/javascript/ Front Mastery brand 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "JavaScript؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/nextjs/ HTTP 390",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/nextjs/ no horizontal overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "Next.js؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/nextjs/ one h1 390",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/nextjs/ RTL 390",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/nextjs/ Front Mastery brand 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "Next.js؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/html-document-semantics/ HTTP 390",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/html-document-semantics/ no horizontal overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "HTML عمیق؛ Document، Semantic و Content Model | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/html-document-semantics/ one h1 390",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/html-document-semantics/ RTL 390",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/html-document-semantics/ Front Mastery brand 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "HTML عمیق؛ Document، Semantic و Content Model | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/nextjs-foundations/ HTTP 390",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/nextjs-foundations/ no horizontal overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/nextjs-foundations/ one h1 390",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/nextjs-foundations/ RTL 390",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/nextjs-foundations/ Front Mastery brand 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ HTTP 390",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ no horizontal overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "پروفایل LinkedIn برای Frontend Developer | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ one h1 390",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ RTL 390",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ Front Mastery brand 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "پروفایل LinkedIn برای Frontend Developer | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ HTTP 390",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ no horizontal overflow 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ one h1 390",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ RTL 390",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ Front Mastery brand 390",
+      "ok": true,
+      "details": {
+        "viewport": 390,
+        "doc": 390,
+        "body": 390,
+        "h1": 1,
+        "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/ HTTP 768",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/ no horizontal overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "Front Mastery؛ مرجع جامع مهندسی Frontend فارسی",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/ one h1 768",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/ RTL 768",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/ Front Mastery brand 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "Front Mastery؛ مرجع جامع مهندسی Frontend فارسی",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/html/ HTTP 768",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/html/ no horizontal overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "HTML؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/html/ one h1 768",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/html/ RTL 768",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/html/ Front Mastery brand 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "HTML؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/javascript/ HTTP 768",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/javascript/ no horizontal overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "JavaScript؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/javascript/ one h1 768",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/javascript/ RTL 768",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/javascript/ Front Mastery brand 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "JavaScript؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/nextjs/ HTTP 768",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/nextjs/ no horizontal overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "Next.js؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/nextjs/ one h1 768",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/nextjs/ RTL 768",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/nextjs/ Front Mastery brand 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "Next.js؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/html-document-semantics/ HTTP 768",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/html-document-semantics/ no horizontal overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "HTML عمیق؛ Document، Semantic و Content Model | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/html-document-semantics/ one h1 768",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/html-document-semantics/ RTL 768",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/html-document-semantics/ Front Mastery brand 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "HTML عمیق؛ Document، Semantic و Content Model | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/nextjs-foundations/ HTTP 768",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/nextjs-foundations/ no horizontal overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/nextjs-foundations/ one h1 768",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/nextjs-foundations/ RTL 768",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/nextjs-foundations/ Front Mastery brand 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ HTTP 768",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ no horizontal overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "پروفایل LinkedIn برای Frontend Developer | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ one h1 768",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ RTL 768",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ Front Mastery brand 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "پروفایل LinkedIn برای Frontend Developer | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ HTTP 768",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ no horizontal overflow 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ one h1 768",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ RTL 768",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ Front Mastery brand 768",
+      "ok": true,
+      "details": {
+        "viewport": 768,
+        "doc": 753,
+        "body": 753,
+        "h1": 1,
+        "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/ HTTP 1440",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/ no horizontal overflow 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "Front Mastery؛ مرجع جامع مهندسی Frontend فارسی",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/ one h1 1440",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/ RTL 1440",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/ Front Mastery brand 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "Front Mastery؛ مرجع جامع مهندسی Frontend فارسی",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/html/ HTTP 1440",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/html/ no horizontal overflow 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "HTML؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/html/ one h1 1440",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/html/ RTL 1440",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/html/ Front Mastery brand 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "HTML؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/javascript/ HTTP 1440",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/javascript/ no horizontal overflow 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "JavaScript؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/javascript/ one h1 1440",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/javascript/ RTL 1440",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/javascript/ Front Mastery brand 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "JavaScript؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/nextjs/ HTTP 1440",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/tracks/nextjs/ no horizontal overflow 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "Next.js؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/tracks/nextjs/ one h1 1440",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/tracks/nextjs/ RTL 1440",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/tracks/nextjs/ Front Mastery brand 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "Next.js؛ مسیر کامل آموزش | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/html-document-semantics/ HTTP 1440",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/html-document-semantics/ no horizontal overflow 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "HTML عمیق؛ Document، Semantic و Content Model | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/html-document-semantics/ one h1 1440",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/html-document-semantics/ RTL 1440",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/html-document-semantics/ Front Mastery brand 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "HTML عمیق؛ Document، Semantic و Content Model | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/nextjs-foundations/ HTTP 1440",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/nextjs-foundations/ no horizontal overflow 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/nextjs-foundations/ one h1 1440",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/nextjs-foundations/ RTL 1440",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/nextjs-foundations/ Front Mastery brand 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "Next.js از صفر؛ مدل ذهنی، نصب و تصمیم‌های معماری | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ HTTP 1440",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ no horizontal overflow 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "پروفایل LinkedIn برای Frontend Developer | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ one h1 1440",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ RTL 1440",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/linkedin-profile-frontend/ Front Mastery brand 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "پروفایل LinkedIn برای Frontend Developer | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ HTTP 1440",
+      "ok": true,
+      "details": 200
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ no horizontal overflow 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ one h1 1440",
+      "ok": true,
+      "details": 1
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ RTL 1440",
+      "ok": true,
+      "details": "rtl"
+    },
+    {
+      "name": "/learn/interview-system-behavioral/ Front Mastery brand 1440",
+      "ok": true,
+      "details": {
+        "viewport": 1440,
+        "doc": 1425,
+        "body": 1425,
+        "h1": 1,
+        "title": "مصاحبه System Design و Behavioral؛ ۳۰ سناریوی حرفه‌ای | Front Mastery",
+        "rtl": "rtl",
+        "legacy": false,
+        "brand": true
+      }
+    },
+    {
+      "name": "study settings opens",
+      "ok": true,
+      "details": {
+        "open": true,
+        "bodyClass": true,
+        "clientHeight": 701,
+        "scrollHeight": 1578,
+        "scrollTop": 877,
+        "overflowY": "auto",
+        "maxBlock": "776.48px",
+        "viewport": 844
+      }
+    },
+    {
+      "name": "study settings body is scrollable",
+      "ok": true,
+      "details": {
+        "open": true,
+        "bodyClass": true,
+        "clientHeight": 701,
+        "scrollHeight": 1578,
+        "scrollTop": 877,
+        "overflowY": "auto",
+        "maxBlock": "776.48px",
+        "viewport": 844
+      }
+    },
+    {
+      "name": "study settings releases body lock",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "global search returns lessons",
+      "ok": true,
+      "details": 4
+    },
+    {
+      "name": "mobile sidebar opens",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "mobile sidebar closes",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "theme toggle changes theme",
+      "ok": true,
+      "details": {
+        "before": "light",
+        "after": "dark"
+      }
+    },
+    {
+      "name": "lesson progress is persisted",
+      "ok": true,
+      "details": true
+    },
+    {
+      "name": "lesson progress survives reload",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "unknown route returns HTTP 404",
+      "ok": true,
+      "details": 404
+    },
+    {
+      "name": "404 page is branded",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "service worker controls page",
+      "ok": true,
+      "details": null
+    },
+    {
+      "name": "warmed lesson reloads offline",
+      "ok": true,
+      "details": "HTML عمیق؛ Document، Semantic و Content Model | Front Mastery"
+    },
+    {
+      "name": "no page runtime errors",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "no local request failures",
+      "ok": true,
+      "details": []
+    },
+    {
+      "name": "no console errors",
+      "ok": true,
+      "details": []
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "requestFailures": [],
+  "summary": {
+    "passed": 176,
+    "failed": 0,
+    "total": 176
+  }
+}
